@@ -4,7 +4,7 @@
  "cbrs": "cbrs/dist/20261121_Cerebras個股模型_v0.1.5.html",
  "skhynix": "skhynix/dist/20261121_SK海力士個股模型_v0.7.9.html",
  "samsung": "samsung/dist/20261121_三星電子個股模型_v0.5.7.html",
- "micron": "micron/dist/20261121_美光個股模型_v0.5.7.html",
+ "micron": "micron/dist/20261204_美光個股模型_v0.5.8.html",
  "arista": "arista/dist/20261121_Arista個股模型_v0.5.7.html",
  "innolight": "innolight/dist/20261121_中際旭創個股模型_v0.4.7.html",
  "ibiden": "ibiden/dist/20261121_Ibiden個股模型_v0.5.8.html",
@@ -26,7 +26,7 @@
  "amd": "amd/dist/20261121_AMD模型_v0.4.9.html",
  "mrvl": "mrvl/dist/20261121_邁威爾個股模型_v0.3.7.html",
  "kioxia": "kioxia/dist/20261121_Kioxia個股模型_v0.5.7.html",
- "sndk": "sndk/dist/20261121_SanDisk個股模型_v0.5.7.html",
+ "sndk": "sndk/dist/20261204_SanDisk個股模型_v0.5.8.html",
  "cohr": "cohr/dist/20261124_Coherent個股模型_v0.4.8.html",
  "lite": "lite/dist/20261121_Lumentum個股模型_v0.5.8.html",
  "eoptolink": "eoptolink/dist/20261121_新易盛個股模型_v0.4.7.html",
@@ -49,8 +49,8 @@
  "smci": "smci/dist/20261121_美超微個股模型_v0.3.9.html",
  "arm": "arm/dist/20261121_Arm個股模型_v0.3.7.html",
  "intc": "intc/dist/20261121_英特爾個股模型_v0.1.1.html",
- "gfs": "gfs/dist/20261121_格芯個股模型_v0.1.1.html",
+ "gfs": "gfs/dist/20261204_格芯個股模型_v0.1.2.html",
  "tel": "tel/dist/20261121_東京威力科創個股模型_v0.1.1.html",
- "vrt": "vrt/dist/20261121_Vertiv個股模型_v0.1.1.html",
- "abb": "abb/dist/20261121_ABB個股模型_v0.1.1.html"
+ "vrt": "vrt/dist/20261204_Vertiv個股模型_v0.1.2.html",
+ "abb": "abb/dist/20261204_ABB個股模型_v0.1.2.html"
 }
