@@ -194,3 +194,10 @@ blockquote { border-left: 3px solid $rule; color: $grey-color-dark; font-style: 
 @media (prefers-reduced-motion: reduce) { .new-badge { animation: none; } }
 
 @media print { .site-header, .site-footer { display: none; } .chart { break-inside: avoid; } }
+
+// Map tabs (compute / software AI / physical AI)
+.map-tabs { display: flex; gap: 6px; margin: 18px 0 14px; border-bottom: 1px solid $rule; }
+.map-tabs a { padding: 8px 14px; font-size: 15px; color: $grey-color; border: 1px solid transparent; border-bottom: 0; border-radius: 6px 6px 0 0; margin-bottom: -1px; text-decoration: none; }
+.map-tabs a:hover { color: $accent; }
+.map-tabs a.active { color: $accent; font-weight: 600; border-color: $rule; background: #fff; }
+.map-plain { color: $grey-color; }

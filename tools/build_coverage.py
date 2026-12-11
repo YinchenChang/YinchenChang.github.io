@@ -371,7 +371,7 @@ def page_html(r, prof, tw):
             continue
         out.append(f"<h2>{html.escape(sec)}</h2>\n{hover(frag)}")
     out.append(f'<p class="cov-note">資料日 {pm.get("asof", "")}。數字出處：滑鼠停在虛線底數字或 ⓘ 上即顯示。'
-               f'研究整理，非投資建議。<a href="{{{{ \'/zh/map/\' | relative_url }}}}">回 AI 算力投資地圖</a></p>')
+               f'研究整理，非投資建議。<a href="{{{{ \'/zh/map/\' | relative_url }}}}">回 AI 投資地圖</a></p>')
     return "\n".join(out) + "\n"
 
 

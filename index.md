@@ -12,7 +12,7 @@ permalink: /
 
 <div class="section-label">Start here</div>
 <div class="cards">
-  <a class="card" href="{{ '/map/' | relative_url }}"><b>AI Compute Investment Map</b><span>The whole stack on one page, with links to the models behind each layer.</span></a>
+  <a class="card" href="{{ '/map/' | relative_url }}"><b>AI Investment Maps</b><span>Three maps: compute, software AI and physical AI, with links to the models behind each company.</span></a>
   <a class="card" href="https://yinchenchang.github.io/company-models/tokenomics/"><b>Tokenomics<span data-new="2026-11-08"></span></b><span>A first-principles model of AI data center economics, as interactive pages (in Chinese).</span></a>
   <a class="card" href="{{ '/writing/' | relative_url }}"><b>Writing</b><span>A weekly note on what the research found, with the key charts.</span></a>
 </div>

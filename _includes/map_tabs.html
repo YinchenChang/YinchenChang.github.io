@@ -1,0 +1,23 @@
+<script>
+// Map tabs: show one panel at a time; the URL hash (#compute, #software, #physical) picks the panel.
+// Without JavaScript all three panels stay visible one after another.
+(function () {
+  var tabs = document.querySelectorAll(".map-tabs a"), panels = document.querySelectorAll(".map-panel");
+  function show(id) {
+    var ok = false;
+    panels.forEach(function (p) { if (p.id === id) ok = true; });
+    if (!ok) id = "compute";
+    panels.forEach(function (p) { p.hidden = p.id !== id; });
+    tabs.forEach(function (t) { t.classList.toggle("active", t.getAttribute("data-tab") === id); });
+  }
+  tabs.forEach(function (t) {
+    t.addEventListener("click", function (e) {
+      e.preventDefault();
+      var id = t.getAttribute("data-tab");
+      history.replaceState(null, "", "#" + id);
+      show(id);
+    });
+  });
+  show(location.hash.slice(1));
+})();
+</script>

@@ -1,0 +1,943 @@
+{
+ "version": "v0.8",
+ "built": "2026-12-07",
+ "prices": "2026-11-20",
+ "n": 100,
+ "n_model": 86,
+ "layers": [
+  {
+   "zh": {
+    "n": "Robotaxi",
+    "q": "每英里成本何時低於價格與自有車成本？誰拿走里程營收？"
+   },
+   "en": {
+    "n": "Robotaxi",
+    "q": "When does cost per mile drop below fares and car ownership? Who keeps the mileage revenue?"
+   },
+   "segs": [
+    {
+     "zh": "Robotaxi 營運",
+     "en": "Robotaxi operators",
+     "items": [
+      {
+       "tk": "WAYMO",
+       "name": "Waymo（Alphabet 分部，視同未上市公司評估）",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "BIDU",
+       "name": "百度（Apollo Go）",
+       "tw": false,
+       "url": "/physical/bidu/",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "TSLA-RT",
+       "name": "Tesla Robotaxi（Tesla 分部，視同未上市公司評估）",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "AMZN",
+       "name": "Amazon（Zoox；Amazon Robotics）",
+       "tw": false,
+       "url": "/stocks/amzn/",
+       "new": null
+      },
+      {
+       "tk": "PONY",
+       "name": "小馬智行 Pony.ai",
+       "tw": false,
+       "url": "/physical/pony/",
+       "new": "2026-11-23"
+      },
+      {
+       "tk": "WRD",
+       "name": "文遠知行 WeRide",
+       "tw": false,
+       "url": "/physical/wrd/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "UBER",
+       "name": "Uber",
+       "tw": false,
+       "url": "/physical/uber/",
+       "new": "2026-12-07"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": {
+    "n": "智慧車（四輪機器人）",
+    "q": "自駕滲透率 × 每車智能內容；整車廠自研會不會吃掉外購？"
+   },
+   "en": {
+    "n": "Smart cars (four-wheeled robots)",
+    "q": "Autonomy penetration x intelligent content per car"
+   },
+   "segs": [
+    {
+     "zh": "ADAS／自駕系統方案（Tier 1 與晶片方案）",
+     "en": "ADAS and autonomy systems (Tier 1 and chip platforms)",
+     "items": [
+      {
+       "tk": "MBLY",
+       "name": "Mobileye",
+       "tw": false,
+       "url": "/physical/mbly/",
+       "new": "2026-11-23"
+      },
+      {
+       "tk": "9660",
+       "name": "地平線 Horizon Robotics",
+       "tw": false,
+       "url": "/physical/9660/",
+       "new": "2026-11-23"
+      },
+      {
+       "tk": "HUAWEI",
+       "name": "華為（乾崑）",
+       "tw": false,
+       "url": "/physical/huawei/",
+       "new": null
+      },
+      {
+       "tk": "6902",
+       "name": "Denso 電裝",
+       "tw": false,
+       "url": "/physical/6902/",
+       "new": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "zh": "智慧車車廠（自駕能力為估值核心）",
+     "en": "Smart-car makers (autonomy drives the valuation)",
+     "items": [
+      {
+       "tk": "TSLA-EV",
+       "name": "Tesla（車與 FSD）",
+       "tw": false,
+       "url": "/models/physical/tesla.html",
+       "new": "2026-12-02"
+      },
+      {
+       "tk": "1211",
+       "name": "比亞迪",
+       "tw": false,
+       "url": "/physical/1211/",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "9868",
+       "name": "小鵬汽車（含人形 IRON）",
+       "tw": false,
+       "url": "/physical/9868/",
+       "new": "2026-11-29"
+      },
+      {
+       "tk": "1810-EV",
+       "name": "小米集團（汽車）",
+       "tw": false,
+       "url": "/models/physical/xiaomi.html",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "2015",
+       "name": "理想汽車",
+       "tw": false,
+       "url": "/physical/2015/",
+       "new": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "zh": "線控底盤（線控轉向、線控煞車）",
+     "en": "By-wire chassis (steering and braking)",
+     "items": [
+      {
+       "tk": "BOSCH",
+       "name": "Bosch 博世",
+       "tw": false,
+       "url": "/physical/bosch/",
+       "new": null
+      },
+      {
+       "tk": "1316",
+       "name": "耐世特 Nexteer",
+       "tw": false,
+       "url": "/physical/1316/",
+       "new": "2026-11-23"
+      },
+      {
+       "tk": "012330",
+       "name": "Hyundai Mobis",
+       "tw": false,
+       "url": "/physical/012330/",
+       "new": "2026-11-29"
+      },
+      {
+       "tk": "603596",
+       "name": "伯特利",
+       "tw": false,
+       "url": "/physical/603596/",
+       "new": "2026-11-29"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": {
+    "n": "工業機器人（含協作）",
+    "q": "AI 能否把機器人從固定工位推向彈性產線？"
+   },
+   "en": {
+    "n": "Industrial robots (incl. cobots)",
+    "q": "Can AI move robots from fixed stations to flexible lines?"
+   },
+   "segs": [
+    {
+     "zh": "工業機器人整機（含協作）",
+     "en": "Industrial robot makers (incl. cobots)",
+     "items": [
+      {
+       "tk": "6954",
+       "name": "Fanuc 發那科",
+       "tw": false,
+       "url": "/physical/6954/",
+       "new": "2026-11-23"
+      },
+      {
+       "tk": "6506",
+       "name": "Yaskawa 安川電機",
+       "tw": false,
+       "url": "/physical/6506/",
+       "new": "2026-11-23"
+      },
+      {
+       "tk": "000333",
+       "name": "美的集團（KUKA）",
+       "tw": false,
+       "url": "/physical/000333/",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "300124",
+       "name": "匯川技術 Inovance",
+       "tw": false,
+       "url": "/physical/300124/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "TER",
+       "name": "Teradyne（Universal Robots）",
+       "tw": false,
+       "url": "/stocks/ter/",
+       "new": null
+      },
+      {
+       "tk": "002747",
+       "name": "埃斯頓 Estun",
+       "tw": false,
+       "url": "/physical/002747/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "7012",
+       "name": "川崎重工",
+       "tw": false,
+       "url": "/physical/7012/",
+       "new": "2026-11-29"
+      },
+      {
+       "tk": "6474",
+       "name": "不二越 Nachi",
+       "tw": false,
+       "url": "/physical/6474/",
+       "new": "2026-11-29"
+      },
+      {
+       "tk": "4585",
+       "name": "達明機器人",
+       "tw": true,
+       "url": "/physical/4585/",
+       "new": "2026-11-29"
+      },
+      {
+       "tk": "454910",
+       "name": "Doosan Robotics",
+       "tw": false,
+       "url": "/physical/454910/",
+       "new": "2026-11-29"
+      },
+      {
+       "tk": "2432",
+       "name": "越疆 Dobot",
+       "tw": false,
+       "url": "/physical/2432/",
+       "new": "2026-11-29"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": {
+    "n": "人形機器人",
+    "q": "每台 BOM、售價與回本期何時跨過門檻？整機會不會外包組裝？"
+   },
+   "en": {
+    "n": "Humanoid robots",
+    "q": "When do BOM, price and payback cross the threshold?"
+   },
+   "segs": [
+    {
+     "zh": "人形機器人整機",
+     "en": "Humanoid robot makers",
+     "items": [
+      {
+       "tk": "UNITREE",
+       "name": "宇樹 Unitree",
+       "tw": false,
+       "url": "/physical/unitree/",
+       "new": "2026-11-23"
+      },
+      {
+       "tk": "TSLA",
+       "name": "Tesla（Optimus；FSD／Robotaxi）",
+       "tw": false,
+       "url": "/physical/tsla/",
+       "new": "2026-12-02"
+      },
+      {
+       "tk": "AGIBOT",
+       "name": "智元 AgiBot（控股上緯新材 688585）",
+       "tw": false,
+       "url": "/physical/agibot/",
+       "new": null
+      },
+      {
+       "tk": "9880",
+       "name": "優必選 UBTech",
+       "tw": false,
+       "url": "/physical/9880/",
+       "new": "2026-11-23"
+      },
+      {
+       "tk": "FIGURE",
+       "name": "Figure AI",
+       "tw": false,
+       "url": "/physical/figure/",
+       "new": null
+      },
+      {
+       "tk": "005380",
+       "name": "現代汽車（Boston Dynamics）",
+       "tw": false,
+       "url": "/physical/005380/",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "1810",
+       "name": "小米集團",
+       "tw": false,
+       "url": "/physical/1810/",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "277810",
+       "name": "Rainbow Robotics",
+       "tw": false,
+       "url": "/physical/277810/",
+       "new": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "zh": "整機代工與組裝",
+     "en": "Contract assembly",
+     "items": [
+      {
+       "tk": "2317",
+       "name": "鴻海",
+       "tw": true,
+       "url": "/stocks/2317/",
+       "new": null
+      },
+      {
+       "tk": "002475",
+       "name": "立訊精密",
+       "tw": false,
+       "url": "/physical/002475/",
+       "new": "2026-12-07"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": {
+    "n": "倉儲物流自動化（AMR、AS/RS）",
+    "q": "每訂單行成本與回本期"
+   },
+   "en": {
+    "n": "Warehouse and logistics automation",
+    "q": "Cost per order line and payback"
+   },
+   "segs": [
+    {
+     "zh": "倉儲物流自動化（AMR、AS/RS）",
+     "en": "Warehouse and logistics automation",
+     "items": [
+      {
+       "tk": "6383",
+       "name": "Daifuku 大福",
+       "tw": false,
+       "url": "/physical/6383/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "SYM",
+       "name": "Symbotic",
+       "tw": false,
+       "url": "/physical/sym/",
+       "new": "2026-11-23"
+      },
+      {
+       "tk": "AUTO",
+       "name": "AutoStore",
+       "tw": false,
+       "url": "/physical/auto/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "2590",
+       "name": "極智嘉 Geek+",
+       "tw": false,
+       "url": "/physical/2590/",
+       "new": "2026-11-23"
+      },
+      {
+       "tk": "KGX",
+       "name": "KION（Dematic）",
+       "tw": false,
+       "url": "/physical/kgx/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "OCDO",
+       "name": "Ocado",
+       "tw": false,
+       "url": "/physical/ocdo/",
+       "new": "2026-11-29"
+      },
+      {
+       "tk": "2464",
+       "name": "盟立",
+       "tw": true,
+       "url": "/physical/2464/",
+       "new": "2026-11-29"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": {
+    "n": "傳動與致動",
+    "q": "每台幾顆、單價曲線、產能瓶頸與國產替代"
+   },
+   "en": {
+    "n": "Transmission and actuation",
+    "q": "Units per robot, price curves, capacity bottlenecks"
+   },
+   "segs": [
+    {
+     "zh": "精密減速機（諧波、RV、行星）",
+     "en": "Precision reducers (harmonic, RV, planetary)",
+     "items": [
+      {
+       "tk": "6324",
+       "name": "Harmonic Drive Systems 哈默納科",
+       "tw": false,
+       "url": "/physical/6324/",
+       "new": "2026-11-23"
+      },
+      {
+       "tk": "6268",
+       "name": "Nabtesco 納博特斯克",
+       "tw": false,
+       "url": "/physical/6268/",
+       "new": "2026-11-23"
+      },
+      {
+       "tk": "688017",
+       "name": "綠的諧波 Leaderdrive",
+       "tw": false,
+       "url": "/physical/688017/",
+       "new": "2026-11-23"
+      },
+      {
+       "tk": "002472",
+       "name": "雙環傳動",
+       "tw": false,
+       "url": "/physical/002472/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "002896",
+       "name": "中大力德",
+       "tw": false,
+       "url": "/physical/002896/",
+       "new": "2026-11-29"
+      },
+      {
+       "tk": "1536",
+       "name": "和大",
+       "tw": true,
+       "url": "/physical/1536/",
+       "new": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "zh": "行星滾柱絲杠與線性傳動",
+     "en": "Planetary roller screws and linear motion",
+     "items": [
+      {
+       "tk": "6481",
+       "name": "THK",
+       "tw": false,
+       "url": "/physical/6481/",
+       "new": "2026-11-23"
+      },
+      {
+       "tk": "2049",
+       "name": "上銀 HIWIN",
+       "tw": true,
+       "url": "/physical/2049/",
+       "new": "2026-11-23"
+      },
+      {
+       "tk": "6471",
+       "name": "NSK 日本精工",
+       "tw": false,
+       "url": "/physical/6471/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "SHA0",
+       "name": "Schaeffler 舍弗勒",
+       "tw": false,
+       "url": "/physical/sha0/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "601100",
+       "name": "恒立液壓",
+       "tw": false,
+       "url": "/physical/601100/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "603667",
+       "name": "五洲新春",
+       "tw": false,
+       "url": "/physical/603667/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "603009",
+       "name": "北特科技",
+       "tw": false,
+       "url": "/physical/603009/",
+       "new": "2026-11-29"
+      },
+      {
+       "tk": "300580",
+       "name": "貝斯特",
+       "tw": false,
+       "url": "/physical/300580/",
+       "new": "2026-11-29"
+      },
+      {
+       "tk": "1597",
+       "name": "直得",
+       "tw": true,
+       "url": "/physical/1597/",
+       "new": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "zh": "馬達、驅動與編碼器",
+     "en": "Motors, drives and encoders",
+     "items": [
+      {
+       "tk": "MAXON",
+       "name": "Maxon（瑞士）",
+       "tw": false,
+       "url": "/physical/maxon/",
+       "new": null
+      },
+      {
+       "tk": "6594",
+       "name": "Nidec 日本電產",
+       "tw": false,
+       "url": "/physical/6594/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "300124-M",
+       "name": "匯川技術（伺服驅動）",
+       "tw": false,
+       "url": "/models/physical/inovance.html",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "RRX",
+       "name": "Regal Rexnord（Kollmorgen 無框馬達）",
+       "tw": false,
+       "url": "/physical/rrx/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "2308",
+       "name": "台達電（伺服與驅動）",
+       "tw": true,
+       "url": "/stocks/2308/",
+       "new": null
+      },
+      {
+       "tk": "603728",
+       "name": "鳴志電器",
+       "tw": false,
+       "url": "/physical/603728/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "4576",
+       "name": "大銀微系統",
+       "tw": true,
+       "url": "/physical/4576/",
+       "new": "2026-11-29"
+      },
+      {
+       "tk": "1504",
+       "name": "東元",
+       "tw": true,
+       "url": "/physical/1504/",
+       "new": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "zh": "致動器模組整合（Tier 1）",
+     "en": "Actuator modules (Tier 1)",
+     "items": [
+      {
+       "tk": "002050",
+       "name": "三花智控",
+       "tw": false,
+       "url": "/physical/002050/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "601689",
+       "name": "拓普集團",
+       "tw": false,
+       "url": "/physical/601689/",
+       "new": "2026-11-24"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": {
+    "n": "感知",
+    "q": "純視覺或多感測？每台、每車感測內容與量產成本"
+   },
+   "en": {
+    "n": "Sensing",
+    "q": "Vision only or multi-sensor? Content per robot and per car"
+   },
+   "segs": [
+    {
+     "zh": "視覺感測（CIS、鏡頭、深度相機）",
+     "en": "Vision sensing (CIS, lenses, depth cameras)",
+     "items": [
+      {
+       "tk": "6758",
+       "name": "Sony 索尼（CIS）",
+       "tw": false,
+       "url": "/physical/6758/",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "603501",
+       "name": "豪威 OmniVision（韋爾）",
+       "tw": false,
+       "url": "/physical/603501/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "2382.HK",
+       "name": "舜宇光學",
+       "tw": false,
+       "url": "/physical/2382-hk/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "011070",
+       "name": "LG Innotek",
+       "tw": false,
+       "url": "/physical/011070/",
+       "new": "2026-11-29"
+      },
+      {
+       "tk": "688322",
+       "name": "奧比中光",
+       "tw": false,
+       "url": "/physical/688322/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "3008",
+       "name": "大立光",
+       "tw": true,
+       "url": "/physical/3008/",
+       "new": "2026-11-29"
+      },
+      {
+       "tk": "3406",
+       "name": "玉晶光",
+       "tw": true,
+       "url": "/physical/3406/",
+       "new": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "zh": "LiDAR",
+     "en": "LiDAR",
+     "items": [
+      {
+       "tk": "HSAI",
+       "name": "禾賽 Hesai",
+       "tw": false,
+       "url": "/physical/hsai/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "2498",
+       "name": "速騰聚創 RoboSense",
+       "tw": false,
+       "url": "/physical/2498/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "OUST",
+       "name": "Ouster",
+       "tw": false,
+       "url": "/physical/oust/",
+       "new": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "zh": "力、扭矩與觸覺感測",
+     "en": "Force, torque and tactile sensing",
+     "items": [
+      {
+       "tk": "NOVT",
+       "name": "Novanta（ATI 力感測）",
+       "tw": false,
+       "url": "/physical/novt/",
+       "new": "2026-11-24"
+      },
+      {
+       "tk": "603662",
+       "name": "柯力傳感",
+       "tw": false,
+       "url": "/physical/603662/",
+       "new": "2026-11-29"
+      },
+      {
+       "tk": "PAXINI",
+       "name": "帕西尼",
+       "tw": false,
+       "url": "/physical/paxini/",
+       "new": null
+      },
+      {
+       "tk": "300007",
+       "name": "漢威科技",
+       "tw": false,
+       "url": "/physical/300007/",
+       "new": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "zh": "工業感測與機器視覺",
+     "en": "Industrial sensing and machine vision",
+     "items": [
+      {
+       "tk": "6861",
+       "name": "Keyence 基恩斯",
+       "tw": false,
+       "url": "/physical/6861/",
+       "new": "2026-11-23"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": {
+    "n": "末端執行",
+    "q": "手部自由度、壽命與成本能否同時過關？"
+   },
+   "en": {
+    "n": "End effectors",
+    "q": "Can dexterity, life and cost pass together?"
+   },
+   "segs": [
+    {
+     "zh": "靈巧手",
+     "en": "Dexterous hands",
+     "items": [
+      {
+       "tk": "INSPIRE",
+       "name": "因時機器人 Inspire Robots",
+       "tw": false,
+       "url": "/physical/inspire/",
+       "new": null
+      },
+      {
+       "tk": "003021",
+       "name": "兆威機電",
+       "tw": false,
+       "url": "/physical/003021/",
+       "new": "2026-11-24"
+      }
+     ]
+    },
+    {
+     "zh": "氣動元件與末端夾爪",
+     "en": "Pneumatics and grippers",
+     "items": [
+      {
+       "tk": "6273",
+       "name": "SMC",
+       "tw": false,
+       "url": "/physical/6273/",
+       "new": "2026-11-23"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": {
+    "n": "運算、電池與線束",
+    "q": "與電動車共用的運算、電池與線束，內容由誰拿走？"
+   },
+   "en": {
+    "n": "Compute, batteries and harnesses",
+    "q": "Who takes the content shared with electric vehicles?"
+   },
+   "segs": [
+    {
+     "zh": "運算晶片（權威：AI供應鏈，只讀）",
+     "en": "Compute chips",
+     "items": [
+      {
+       "tk": "NVDA-C",
+       "name": "NVIDIA（Jetson Thor、DRIVE Thor）",
+       "tw": false,
+       "url": "/stocks/nvda/",
+       "new": null
+      },
+      {
+       "tk": "2330",
+       "name": "台積電（代工）",
+       "tw": true,
+       "url": "/stocks/2330/",
+       "new": null
+      },
+      {
+       "tk": "QCOM",
+       "name": "Qualcomm",
+       "tw": false,
+       "url": "/physical/qcom/",
+       "new": null
+      },
+      {
+       "tk": "AMBA",
+       "name": "Ambarella",
+       "tw": false,
+       "url": "/physical/amba/",
+       "new": null
+      }
+     ]
+    },
+    {
+     "zh": "電池",
+     "en": "Batteries",
+     "items": [
+      {
+       "tk": "300750",
+       "name": "寧德時代 CATL",
+       "tw": false,
+       "url": "/physical/300750/",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "373220",
+       "name": "LG Energy Solution",
+       "tw": false,
+       "url": "/physical/373220/",
+       "new": "2026-11-29"
+      },
+      {
+       "tk": "6752",
+       "name": "Panasonic",
+       "tw": false,
+       "url": "/physical/6752/",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "006400",
+       "name": "Samsung SDI",
+       "tw": false,
+       "url": "/physical/006400/",
+       "new": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "zh": "線束、連接器與結構件",
+     "en": "Harnesses, connectors and structural parts",
+     "items": [
+      {
+       "tk": "3665",
+       "name": "貿聯-KY",
+       "tw": true,
+       "url": "/physical/3665/",
+       "new": "2026-11-29"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
