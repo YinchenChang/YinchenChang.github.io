@@ -7,7 +7,9 @@ Source for Andy Chang's public research site: essays and the AI Investment Maps 
 - `map/index.md`, `zh/map/index.md` — the map page, three tabs: compute (layers in `_data/map.yml`), software AI and physical AI (`_data/map_software.json`, `_data/map_physical.json`)
 - `physical/<ticker>/`, `software/<ticker>/`, `models/physical/`, `models/software/` — company pages and mirrored model pages for the physical AI and software AI maps, written by `tools/build_maps.py` from `company-models/physical_ai/map/dist/data.json` and `software_ai/map/dist/data.json`
 
-Weekly update, in this order: `python3 tools/build_coverage.py <company-models>`, then `python3 tools/build_maps.py <company-models>`, then `python3 tools/check_tw.py <company-models>`. Any of the three stops on a Taiwan valuation leak.
+- `nomics/<name>/` — mirrored -nomics pages (Tokenomics, Wattonomics, Siliconomics, Adoptonomics, Robonomics) from company-models gh-pages, written by `tools/build_nomics.py` (Taiwan valuation rows dropped, links kept on this site)
+
+Weekly update, in this order: `python3 tools/build_coverage.py <company-models>`, then `python3 tools/build_maps.py <company-models>`, then (when a -nomics page changes) `python3 tools/build_nomics.py <gh-pages export> --cm <company-models>`, then `python3 tools/check_tw.py <company-models>`. Any of the three stops on a Taiwan valuation leak.
 - `coverage/`, `zh/coverage/`, `stocks/<ticker>/` — company coverage, generated weekly by `tools/build_coverage.py` from the AI Investment Map (`company-models/markets/invest_map/dist/data.json`)
 - `models/<folder>.html` — mirrored model pages (non-Taiwan, non-private only; written by `tools/build_coverage.py`)
 

@@ -12,6 +12,7 @@
 - en: {n: "Clouds and neoclouds", q: "Who buys the capacity, and can they fund it?"}
   zh: {n: "雲端與新雲", q: "誰買下這些算力？資金撐得住嗎？"}
   segs:
+    - {s: live, en: "Wattonomics: who is building how much AI capacity, when, and who pays", zh: "Wattonomics 瓦帳：誰在蓋多少算力、何時上線、錢從哪裡來", en_note: "Read-only page (in Chinese): gigawatts online by player, capex and the funding gap", zh_note: "唯讀網頁：各玩家上線 GW、資本支出與資金缺口", url: "/nomics/wattonomics/", new: "2026-12-11"}
     - s: live
       en: "Hyperscalers"
       zh: "大型雲端"
@@ -23,11 +24,11 @@
 - en: {n: "One gigawatt of AI capacity", q: "What can a gigawatt earn, and what does it cost to own?"}
   zh: {n: "1 GW 的 AI 算力", q: "1 GW 能賺多少？持有成本多少？"}
   segs:
-    - {s: live, en: "Tokenomics: from GPU specs to data center P&L", zh: "Tokenomics：從 GPU 規格到資料中心損益", en_note: "Interactive read-only pages, 11 pages (in Chinese); updated with each model version. Source code on GitHub", zh_note: "互動唯讀網頁 11 頁，隨模型版本更新；原始碼公開於 GitHub", url: "https://yinchenchang.github.io/company-models/tokenomics/", new: "2026-11-08"}
+    - {s: live, en: "Tokenomics: from GPU specs to data center P&L", zh: "Tokenomics：從 GPU 規格到資料中心損益", en_note: "Read-only pages, 11 pages (in Chinese); updated with each model version", zh_note: "唯讀網頁 11 頁，隨模型版本更新", url: "/nomics/tokenomics/", new: "2026-11-08"}
 - en: {n: "Where the capex goes", q: "How is each dollar of a gigawatt split?"}
   zh: {n: "資本支出流向", q: "每 GW 的每一塊錢怎麼分？"}
   segs:
-    - {s: live, en: "Chip content per gigawatt (servers, networking, facility)", zh: "每 GW 晶片內容（伺服器、網通、廠房）", en_note: "Spreadsheet model; web page coming", zh_note: "試算表模型；網頁版製作中"}
+    - {s: live, en: "Siliconomics: chip content per gigawatt and the AI semiconductor baseline", zh: "Siliconomics：每 GW 晶片內容與 AI 半導體產業基準", en_note: "Read-only page (in Chinese): HBM, content per unit, networking, chip shares, unit shipments, wafers and tools", zh_note: "唯讀網頁：HBM、每顆內容、網通、晶片商份額、出貨顆數、晶圓與設備", url: "/nomics/siliconomics/", new: "2026-12-11"}
 - en: {n: "Accelerators", q: "GPU versus custom ASIC: units versus dollars"}
   zh: {n: "加速器", q: "GPU 與客製 ASIC：顆數與金額"}
   segs:

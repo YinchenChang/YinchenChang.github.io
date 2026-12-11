@@ -58,7 +58,7 @@ def main(cm, files):
     tw = [v for v in d["valuation"] if v.get("ccy") == "TWD"]
     tw += tw_other_maps(Path(cm))
     if not files:
-        files = [p for g in ("_posts/*.md", "stocks/*/index.html", "physical/*/index.html", "software/*/index.html",
+        files = [p for g in ("_posts/*.md", "stocks/*/index.html", "physical/*/index.html", "software/*/index.html", "nomics/**/*.html",
                              "coverage/index.html", "zh/coverage/index.html", "*.md", "zh/**/*.md",
                              "map/*.md") for p in SITE.glob(g)]
     bad = []
@@ -69,7 +69,7 @@ def main(cm, files):
         for i, line in enumerate(units, 1):
             for v in tw:
                 names = {v["name"], v["tk"]} | set(v.get("alias", ()))
-                if not any(re.search(rf"(?<![0-9A-Za-z]){re.escape(n)}(?![0-9A-Za-z])", line) for n in names):
+                if not any(re.search(rf"(?<![0-9A-Za-z.,]){re.escape(n)}(?![0-9A-Za-z]|[.,]\d)", line) for n in names):
                     continue
                 w = [x for x in WORDS if x in line]
                 n = [x for x in nums(v.get("center")) | nums(v.get("bear"))
