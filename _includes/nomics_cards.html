@@ -1,0 +1,9 @@
+{%- comment -%} The five -nomics ledgers (mirrored under /nomics/ by tools/build_nomics.py). {%- endcomment -%}
+{%- assign L = include.lang -%}
+<div class="cards cards-nomics">
+  <a class="card" href="{{ '/nomics/tokenomics/' | relative_url }}"><b>Tokenomics</b><span>{% if L == 'zh' %}算力：1 GW 的產能、成本、營收與回本{% else %}Compute: what a gigawatt produces, costs, earns and pays back{% endif %}</span></a>
+  <a class="card" href="{{ '/nomics/wattonomics/' | relative_url }}"><b>Wattonomics<span data-new="2026-12-11"></span></b><span>{% if L == 'zh' %}算力：誰在蓋多少、何時上線、錢從哪裡來{% else %}Compute: who builds how much, when, and who pays{% endif %}</span></a>
+  <a class="card" href="{{ '/nomics/siliconomics/' | relative_url }}"><b>Siliconomics<span data-new="2026-12-11"></span></b><span>{% if L == 'zh' %}算力：AI 半導體產業基準與每 GW 晶片內容{% else %}Compute: the AI chip baseline and chip content per gigawatt{% endif %}</span></a>
+  <a class="card" href="{{ '/nomics/adoptonomics/' | relative_url }}"><b>Adoptonomics<span data-new="2026-12-11"></span></b><span>{% if L == 'zh' %}軟體 AI：用了多少、多深、花多少、回報多少{% else %}Software AI: how much AI is used, what it costs and returns{% endif %}</span></a>
+  <a class="card" href="{{ '/nomics/robonomics/' | relative_url }}"><b>Robonomics<span data-new="2026-12-11"></span></b><span>{% if L == 'zh' %}實體 AI：部署量、每台用量與零組件營收對帳{% else %}Physical AI: deployments, usage per unit and parts revenue, reconciled{% endif %}</span></a>
+</div>
