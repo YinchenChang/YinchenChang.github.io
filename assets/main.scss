@@ -201,3 +201,5 @@ blockquote { border-left: 3px solid $rule; color: $grey-color-dark; font-style: 
 .map-tabs a:hover { color: $accent; }
 .map-tabs a.active { color: $accent; font-weight: 600; border-color: $rule; background: #fff; }
 .map-plain { color: $grey-color; }
+.map-nomics { border: 1px solid $rule; border-left: 3px solid $brand-color; border-radius: 6px; background: #fff; padding: 10px 14px; margin: 0 0 12px; font-size: 15px; }
+.map-nomics a { font-weight: 600; }
