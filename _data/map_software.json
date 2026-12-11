@@ -1,0 +1,1378 @@
+{
+ "version": "v0.2",
+ "built": "2026-11-23",
+ "prices": "2026-12-03、2026-12-04",
+ "n": 170,
+ "n_model": 37,
+ "layers": [
+  {
+   "zh": {
+    "n": "基礎與資料層",
+    "q": "資料、資安與開發工具：AI 讓用量變大還是變小？"
+   },
+   "en": {
+    "n": "Data and infrastructure software",
+    "q": "Data, security and developer tools: does AI grow usage or shrink it?"
+   },
+   "segs": [
+    {
+     "zh": "資料平台、資料庫與可觀測性",
+     "en": "Data platforms, databases and observability",
+     "q": "AI 工作負載會不會讓資料層的用量計價營收加速？",
+     "items": [
+      {
+       "tk": "DBRX",
+       "name": "Databricks",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "ORCL",
+       "name": "Oracle",
+       "tw": false,
+       "url": "/stocks/orcl/",
+       "new": null
+      },
+      {
+       "tk": "DDOG",
+       "name": "Datadog",
+       "tw": false,
+       "url": "/software/ddog/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "PLTR",
+       "name": "Palantir",
+       "tw": false,
+       "url": "/software/pltr/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "SNOW",
+       "name": "Snowflake",
+       "tw": false,
+       "url": "/software/snow/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "MDB",
+       "name": "MongoDB",
+       "tw": false,
+       "url": "/software/mdb/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "688031",
+       "name": "星環科技",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    },
+    {
+     "zh": "資安",
+     "en": "Security",
+     "q": "代理數量暴增後，身分與端點的防護面積放大多少？",
+     "items": [
+      {
+       "tk": "CRWD",
+       "name": "CrowdStrike",
+       "tw": false,
+       "url": "/software/crwd/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "PANW",
+       "name": "Palo Alto Networks",
+       "tw": false,
+       "url": "/software/panw/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "NET",
+       "name": "Cloudflare",
+       "tw": false,
+       "url": "/software/net/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "FTNT",
+       "name": "Fortinet",
+       "tw": false,
+       "url": "/software/ftnt/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "OKTA",
+       "name": "Okta",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "ZS",
+       "name": "Zscaler",
+       "tw": false,
+       "url": "/software/zs/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "4704",
+       "name": "Trend Micro 趨勢科技",
+       "tw": false,
+       "url": "/software/4704/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "CHKP",
+       "name": "Check Point",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "688561",
+       "name": "奇安信",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "300454",
+       "name": "深信服",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    },
+    {
+     "zh": "開發工具與 DevOps",
+     "en": "Developer tools and DevOps",
+     "q": "AI 寫程式後，開發工具按人頭收費的基數會縮還是擴？",
+     "items": [
+      {
+       "tk": "TEAM",
+       "name": "Atlassian",
+       "tw": false,
+       "url": "/software/team/",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "MSFT-GH",
+       "name": "Microsoft",
+       "tw": false,
+       "url": "/stocks/msft/",
+       "new": null
+      },
+      {
+       "tk": "GTLB",
+       "name": "GitLab",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "FROG",
+       "name": "JFrog",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": {
+    "n": "企業應用層",
+    "q": "記錄系統與席位：代理會取代席位，還是成為新的計價單位？"
+   },
+   "en": {
+    "n": "Enterprise applications",
+    "q": "Systems of record and seats: do agents replace seats or become the new unit of pricing?"
+   },
+   "segs": [
+    {
+     "zh": "前台：CRM、客服與行銷自動化",
+     "en": "Front office: CRM, service and marketing automation",
+     "q": "客服與業務席位被代理取代後，按任務計價能否補回營收？",
+     "items": [
+      {
+       "tk": "CRM",
+       "name": "Salesforce",
+       "tw": false,
+       "url": "/software/crm/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "HUBS",
+       "name": "HubSpot",
+       "tw": false,
+       "url": "/software/hubs/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "NICE",
+       "name": "NICE",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "FRSH",
+       "name": "Freshworks",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "4443",
+       "name": "Sansan",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "ZENDESK",
+       "name": "Zendesk",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    },
+    {
+     "zh": "ERP、財務與供應鏈（記錄系統）",
+     "en": "ERP, finance and supply chain (systems of record)",
+     "q": "記錄系統是代理的資料來源：護城河更深，還是被代理繞過？",
+     "items": [
+      {
+       "tk": "INTU",
+       "name": "Intuit",
+       "tw": false,
+       "url": "/software/intu/",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "SAP",
+       "name": "SAP",
+       "tw": false,
+       "url": "/software/sap/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "ORCL-ERP",
+       "name": "Oracle",
+       "tw": false,
+       "url": "/stocks/orcl/",
+       "new": null
+      },
+      {
+       "tk": "4684",
+       "name": "OBIC",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "XRO",
+       "name": "Xero",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "600588",
+       "name": "用友網絡",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "0268.HK",
+       "name": "金蝶國際",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "3994",
+       "name": "Money Forward",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "4478",
+       "name": "freee",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "300378",
+       "name": "鼎捷數智",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    },
+    {
+     "zh": "人資、薪酬與招聘平台",
+     "en": "HR, payroll and recruiting",
+     "q": "企業少招人，人資席位與招聘廣告量會同步縮嗎？",
+     "items": [
+      {
+       "tk": "ADP",
+       "name": "ADP",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "6098",
+       "name": "Recruit 瑞可利",
+       "tw": false,
+       "url": "/software/6098/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "WDAY",
+       "name": "Workday",
+       "tw": false,
+       "url": "/software/wday/",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "PAYX",
+       "name": "Paychex",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "BZ",
+       "name": "看準科技",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "3130",
+       "name": "104 人力銀行",
+       "tw": true,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "SEK",
+       "name": "SEEK",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    },
+    {
+     "zh": "工作流、ITSM 與流程自動化（含 RPA）",
+     "en": "Workflow, ITSM and process automation (incl. RPA)",
+     "q": "代理平台會吃掉 RPA 與工單系統，還是工作流平台成為代理的調度層？",
+     "items": [
+      {
+       "tk": "NOW",
+       "name": "ServiceNow",
+       "tw": false,
+       "url": "/software/now/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "PATH",
+       "name": "UiPath",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "MNDY",
+       "name": "monday.com",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "APPN",
+       "name": "Appian",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "ASAN",
+       "name": "Asana",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    },
+    {
+     "zh": "設計、文件與協作生產力",
+     "en": "Design, documents and collaboration",
+     "q": "生成式工具把創作門檻降到零後，專業席位還值多少？",
+     "items": [
+      {
+       "tk": "ADBE",
+       "name": "Adobe",
+       "tw": false,
+       "url": "/software/adbe/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "ADSK",
+       "name": "Autodesk",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "MSFT-365",
+       "name": "Microsoft",
+       "tw": false,
+       "url": "/stocks/msft/",
+       "new": null
+      },
+      {
+       "tk": "CANVA",
+       "name": "Canva",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "DOCU",
+       "name": "DocuSign",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "FIG",
+       "name": "Figma",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "688111",
+       "name": "金山辦公",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "BOX",
+       "name": "Box",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "4776",
+       "name": "Cybozu",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "DBX",
+       "name": "Dropbox",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "300624",
+       "name": "萬興科技",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    },
+    {
+     "zh": "垂直軟體與專業資訊（法律、醫療、金融、政府）",
+     "en": "Vertical software and professional information",
+     "q": "專有資料是護城河，還是被模型以低價重做？",
+     "items": [
+      {
+       "tk": "RELX",
+       "name": "RELX",
+       "tw": false,
+       "url": "/software/relx/",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "SPGI",
+       "name": "S&P Global",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "TRI",
+       "name": "Thomson Reuters",
+       "tw": false,
+       "url": "/software/tri/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "VEEV",
+       "name": "Veeva",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "CSU",
+       "name": "Constellation Software",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "GWRE",
+       "name": "Guidewire",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "LSEG",
+       "name": "London Stock Exchange Group",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "2413",
+       "name": "M3",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "TYL",
+       "name": "Tyler Technologies",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "WKL",
+       "name": "Wolters Kluwer",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "600570",
+       "name": "恒生電子",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": {
+    "n": "服務層",
+    "q": "按人天計價的服務被 AI 通縮多少？"
+   },
+   "en": {
+    "n": "Services",
+    "q": "How much does AI deflate services priced by the hour?"
+   },
+   "segs": [
+    {
+     "zh": "IT 服務、顧問與外包",
+     "en": "IT services, consulting and outsourcing",
+     "q": "按人天計價被按成果計價取代，AI 導入新需求能否抵銷通縮？",
+     "items": [
+      {
+       "tk": "ACN",
+       "name": "Accenture",
+       "tw": false,
+       "url": "/software/acn/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "6702",
+       "name": "Fujitsu 富士通",
+       "tw": false,
+       "url": "/software/6702/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "NTTDATA",
+       "name": "NTT Data",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "TCS",
+       "name": "Tata Consultancy Services",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "INFY",
+       "name": "Infosys",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "6701",
+       "name": "NEC",
+       "tw": false,
+       "url": "/software/6701/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "4307",
+       "name": "野村總研 NRI",
+       "tw": false,
+       "url": "/software/4307/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "064400",
+       "name": "LG CNS",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "301236",
+       "name": "軟通動力",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "CAP",
+       "name": "Capgemini",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "CTSH",
+       "name": "Cognizant",
+       "tw": false,
+       "url": "/software/ctsh/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "HCLTECH",
+       "name": "HCLTech",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "IBM",
+       "name": "IBM",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "018260",
+       "name": "Samsung SDS",
+       "tw": false,
+       "url": "/software/018260/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "LTIM",
+       "name": "LTIMindtree",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "SCSK",
+       "name": "SCSK",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "3626",
+       "name": "TIS",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "TECHM",
+       "name": "Tech Mahindra",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "WIPRO",
+       "name": "Wipro",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "0354.HK",
+       "name": "中軟國際",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "6214",
+       "name": "精誠資訊",
+       "tw": true,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "EPAM",
+       "name": "EPAM",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    },
+    {
+     "zh": "業務流程外包與客服中心",
+     "en": "Business process outsourcing and contact centers",
+     "q": "客服與後台人力被代理替代的速度？",
+     "items": [
+      {
+       "tk": "TEP",
+       "name": "Teleperformance",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "CNXC",
+       "name": "Concentrix",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "G",
+       "name": "Genpact",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "FSL",
+       "name": "Firstsource",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "9715",
+       "name": "Transcosmos",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": {
+    "n": "網路平台層",
+    "q": "廣告、電商、遊戲與內容：AI 增量大於分流嗎？"
+   },
+   "en": {
+    "n": "Internet platforms",
+    "q": "Ads, commerce, games and content: does AI add more than it diverts?"
+   },
+   "segs": [
+    {
+     "zh": "數位廣告：搜尋、社群與廣告科技",
+     "en": "Digital advertising: search, social and ad tech",
+     "q": "AI 提升轉換率帶來的增量，大於聊天介面分流搜尋的損失嗎？",
+     "items": [
+      {
+       "tk": "GOOGL",
+       "name": "Alphabet",
+       "tw": false,
+       "url": "/stocks/googl/",
+       "new": null
+      },
+      {
+       "tk": "META",
+       "name": "Meta",
+       "tw": false,
+       "url": "/stocks/meta/",
+       "new": null
+      },
+      {
+       "tk": "BYTEDANCE",
+       "name": "字節跳動",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "0700-ADS",
+       "name": "騰訊",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "APP",
+       "name": "AppLovin",
+       "tw": false,
+       "url": "/software/app/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "4689",
+       "name": "LY Corp",
+       "tw": false,
+       "url": "/software/4689/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "035420",
+       "name": "Naver",
+       "tw": false,
+       "url": "/software/035420/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "9888",
+       "name": "百度",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "4751",
+       "name": "CyberAgent",
+       "tw": false,
+       "url": "/software/4751/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "035720",
+       "name": "Kakao",
+       "tw": false,
+       "url": "/software/035720/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "TTD",
+       "name": "The Trade Desk",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "1024.HK",
+       "name": "快手",
+       "tw": false,
+       "url": "/software/1024-hk/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "PINS",
+       "name": "Pinterest",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "RDDT",
+       "name": "Reddit",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    },
+    {
+     "zh": "廣告代理與行銷服務",
+     "en": "Ad agencies and marketing services",
+     "q": "創意與媒體採購被平台自動化後，代理商的佣金還剩多少？",
+     "items": [
+      {
+       "tk": "OMC",
+       "name": "Omnicom",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "PUB",
+       "name": "Publicis",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "WPP",
+       "name": "WPP",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "4324",
+       "name": "電通 Dentsu",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "2433",
+       "name": "博報堂 DY",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    },
+    {
+     "zh": "電商、旅遊與本地服務平台",
+     "en": "E-commerce, travel and local services",
+     "q": "購物代理繞過入口，抽成與廣告營收會被誰拿走？",
+     "items": [
+      {
+       "tk": "AMZN-EC",
+       "name": "Amazon",
+       "tw": false,
+       "url": "/stocks/amzn/",
+       "new": null
+      },
+      {
+       "tk": "BABA-EC",
+       "name": "阿里巴巴",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "BKNG",
+       "name": "Booking Holdings",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "SHOP",
+       "name": "Shopify",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "PDD",
+       "name": "拼多多",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "3690",
+       "name": "美團",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "CPNG",
+       "name": "Coupang",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "MELI",
+       "name": "MercadoLibre",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "SE",
+       "name": "Sea",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "9618",
+       "name": "京東",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "9961",
+       "name": "攜程 Trip.com",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "4755",
+       "name": "樂天集團",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "4385",
+       "name": "Mercari",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "8454",
+       "name": "富邦媒",
+       "tw": true,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "GRAB",
+       "name": "Grab",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    },
+    {
+     "zh": "遊戲",
+     "en": "Games",
+     "q": "AI 降低開發成本，是放大 IP 龍頭，還是讓內容供給氾濫？",
+     "items": [
+      {
+       "tk": "6758-GAM",
+       "name": "Sony",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "7974",
+       "name": "任天堂",
+       "tw": false,
+       "url": "/software/7974/",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "0700-GAM",
+       "name": "騰訊",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "MSFT-GAM",
+       "name": "Microsoft",
+       "tw": false,
+       "url": "/stocks/msft/",
+       "new": null
+      },
+      {
+       "tk": "RBLX",
+       "name": "Roblox",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "MIHOYO",
+       "name": "米哈遊",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "9999",
+       "name": "網易",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "9697",
+       "name": "Capcom",
+       "tw": false,
+       "url": "/software/9697/",
+       "new": "2026-12-03"
+      },
+      {
+       "tk": "259960",
+       "name": "Krafton",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "3659",
+       "name": "Nexon",
+       "tw": false,
+       "url": "/software/3659/",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "TTWO",
+       "name": "Take-Two",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "7832",
+       "name": "萬代南夢宮",
+       "tw": false,
+       "url": "/software/7832/",
+       "new": "2026-12-07"
+      },
+      {
+       "tk": "CDR",
+       "name": "CD Projekt",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "EA",
+       "name": "Electronic Arts",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "9766",
+       "name": "Konami",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "U",
+       "name": "Unity",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "036570",
+       "name": "NCSoft",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "251270",
+       "name": "Netmarble",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "9684",
+       "name": "Square Enix",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "3293",
+       "name": "鈊象",
+       "tw": true,
+       "url": null,
+       "new": null
+      }
+     ]
+    },
+    {
+     "zh": "內容、串流與 IP",
+     "en": "Content, streaming and IP",
+     "q": "AI 生成內容讓內容成本下降，還是稀釋付費意願？",
+     "items": [
+      {
+       "tk": "NFLX",
+       "name": "Netflix",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "SPOT",
+       "name": "Spotify",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "1698",
+       "name": "騰訊音樂",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "WBTN",
+       "name": "Webtoon Entertainment",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "352820",
+       "name": "HYBE",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "9468",
+       "name": "KADOKAWA",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "9626",
+       "name": "嗶哩嗶哩",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "9602",
+       "name": "東寶 Toho",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": {
+    "n": "AI 原生應用",
+    "q": "原生應用的毛利撐得住嗎？"
+   },
+   "en": {
+    "n": "AI-native applications",
+    "q": "Can AI-native apps hold their margins?"
+   },
+   "segs": [
+    {
+     "zh": "AI 原生應用與代理",
+     "en": "AI-native applications and agents",
+     "q": "原生應用的毛利能否撐過模型商下游化與推論成本？",
+     "items": [
+      {
+       "tk": "ANYSPHERE",
+       "name": "Anysphere",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "DUOL",
+       "name": "Duolingo",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "HARVEY",
+       "name": "Harvey",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "PERPLEXITY",
+       "name": "Perplexity",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "SIERRA",
+       "name": "Sierra",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "1357",
+       "name": "美圖",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "4180",
+       "name": "Appier 沛星",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "3993",
+       "name": "PKSHA Technology",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "6682",
+       "name": "第四範式",
+       "tw": false,
+       "url": null,
+       "new": null
+      },
+      {
+       "tk": "AI",
+       "name": "C3.ai",
+       "tw": false,
+       "url": null,
+       "new": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

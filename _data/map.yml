@@ -71,7 +71,11 @@
     - s: live
       en: "Power and cooling"
       zh: "電源與散熱"
-      tks: ["2308", "2301", "3017", "3324", "3653", VRT, ABBN]
+      tks: ["2308", "2301", "3017", "3324", "3653", "8996", VRT, ABBN]
+    - s: live
+      en: "Electronic components distribution"
+      zh: "電子零組件通路"
+      tks: ["3702"]
 - en: {n: "Foundry, packaging and substrates", q: "Is wafer and packaging capacity the ceiling?"}
   zh: {n: "晶圓代工、封裝與載板", q: "晶圓與封裝產能是不是上限？"}
   segs:
