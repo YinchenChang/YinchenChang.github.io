@@ -112,6 +112,8 @@ blockquote { border-left: 3px solid $rule; color: $grey-color-dark; font-style: 
 .home-intro { font-family: $serif-font-family; font-size: 24px; line-height: 1.55; color: $accent; margin-bottom: 30px; }
 .section-label { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: $grey-color; margin: 40px 0 10px;
   padding-bottom: 8px; border-bottom: 1px solid $rule; }
+.cards-nomics { grid-template-columns: repeat(5, 1fr) !important; gap: 10px; } .cards-nomics .card { padding: 12px 12px; } .cards-nomics .card b { font-size: 15.5px; } .cards-nomics .card > span { font-size: 13px; }
+@include media-query($on-palm) { .cards-nomics { grid-template-columns: 1fr 1fr !important; } }
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 0 0 10px; }
 @include media-query($on-palm) { .cards { grid-template-columns: 1fr; } }
 .card, .card:visited { display: block; border: 1px solid $rule; border-radius: 8px; padding: 16px 18px; background: #fff; color: $text-color; transition: border-color .15s, box-shadow .15s; }

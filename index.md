@@ -13,9 +13,12 @@ permalink: /
 <div class="section-label">Start here</div>
 <div class="cards">
   <a class="card" href="{{ '/map/' | relative_url }}"><b>AI Investment Maps</b><span>Three maps: compute, software AI and physical AI, with links to the models behind each company.</span></a>
-  <a class="card" href="https://yinchenchang.github.io/company-models/tokenomics/"><b>Tokenomics<span data-new="2026-11-08"></span></b><span>A first-principles model of AI data center economics, as interactive pages (in Chinese).</span></a>
   <a class="card" href="{{ '/writing/' | relative_url }}"><b>Writing</b><span>A weekly note on what the research found, with the key charts.</span></a>
 </div>
+
+<div class="section-label">Industry ledgers (-nomics)</div>
+{% include nomics_cards.html lang="en" %}
+<p class="footer-note">Read-only pages in Chinese; every figure traces to a recalculated workbook.</p>
 
 <div class="section-label">Latest</div>
 {% include post_index.html lang="en" limit=5 %}

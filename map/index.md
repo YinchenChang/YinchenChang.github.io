@@ -6,7 +6,10 @@ lang: en
 alt: /zh/map/
 ---
 
-Three maps of the AI economy. **Compute** follows the money from demand for AI services down through data centers into chips, memory, networks, factories and tools. **Software AI** asks which software businesses AI grows and which it squeezes. **Physical AI** covers robotaxis, smart cars, robots and the parts they share. Open a layer and click a company to open its page: what it does, where it sits, its rating and model. Company pages are in Chinese; Taiwan-listed companies show company information only, without target price or upside. Companies in grey are on the map but have no model yet. The -nomics pages (Tokenomics, Wattonomics, Siliconomics, Adoptonomics, Robonomics) are the industry-level ledgers behind the maps; they open as read-only pages in Chinese.
+Three maps of the AI economy. **Compute** follows the money from demand for AI services down through data centers into chips, memory, networks, factories and tools. **Software AI** asks which software businesses AI grows and which it squeezes. **Physical AI** covers robotaxis, smart cars, robots and the parts they share. Open a layer and click a company to open its page: what it does, where it sits, its rating and model. Company pages are in Chinese; Taiwan-listed companies show company information only, without target price or upside. Companies in grey are on the map but have no model yet. Above the tabs are the five industry ledgers (-nomics) behind the maps; they open as read-only pages in Chinese.
+
+<div class="section-label">Industry ledgers behind the maps</div>
+{% include nomics_cards.html lang="en" %}
 
 <nav class="map-tabs" role="tablist">
   <a href="#compute" data-tab="compute">Compute</a>
