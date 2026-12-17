@@ -16,6 +16,9 @@ Rules (Andy 2026-10-31):
     has the target), and profile lines that quote any target price. Rating shown only if
     SHOW_TW_RATING is True (default False until Andy decides).
   * Other markets: published as the map shows them.
+  * Reading pages (Andy 2026-12-17): where the AI supply-chain project has published a 個股閱讀頁 for the
+    company (company-models gh-pages stocks/<folder>.html), /models/<folder>.html is that reading page
+    (Taiwan peers' valuation rows dropped); companies without one keep the model HTML. See reading_pages().
   * Every non-Taiwan company on the map links to its own model page (Andy 2026-11-14: "只要不是台股，
     其他的个股都要附上他们自己的个股模型的连接"). This replaces the earlier rule that skipped
     meta.private_models (OpenAI, Anthropic). If the file the map names has been superseded, the newest
@@ -131,6 +134,38 @@ def model_src(cm: Path, m: dict):
     return cands[-1] if cands else None
 
 
+_READING = {}
+
+
+def reading_pages(cm: Path):
+    """folder -> published 個股閱讀頁 (company-models gh-pages stocks/<folder>.html). Only pages the AI
+    supply-chain project has already published count; the rest keep the model HTML. Fetch failure stops the build
+    (silently falling back would put old pages back on the site)."""
+    if _READING:
+        return _READING
+    import subprocess, tarfile, io
+    try:
+        subprocess.run(["git", "-C", str(cm), "fetch", "-q", "--depth", "1", "origin", "gh-pages"], check=True)
+        tar = subprocess.run(["git", "-C", str(cm), "archive", "FETCH_HEAD", "stocks"], check=True,
+                             capture_output=True).stdout
+    except subprocess.CalledProcessError as e:
+        sys.exit(f"STOP — cannot read reading pages from company-models gh-pages: {e}")
+    with tarfile.open(fileobj=io.BytesIO(tar)) as tf:
+        for m in tf.getmembers():
+            if m.isfile() and m.name.startswith("stocks/") and m.name.endswith(".html"):
+                _READING[m.name[len("stocks/"):-len(".html")]] = tf.extractfile(m).read().decode("utf-8")
+    if not _READING:
+        sys.exit("STOP — company-models gh-pages has no stocks/*.html reading pages")
+    return _READING
+
+
+def mirror_body(src):
+    """Text written for one mirrored page: a reading page (str, Taiwan peers' valuation rows dropped) or a model file."""
+    if isinstance(src, str):
+        return sanitize_tw_peers(src)
+    return src.read_text(encoding="utf-8")
+
+
 def build(cm: Path, today: dt.date):
     data = json.loads((cm / "markets/invest_map/dist/data.json").read_text(encoding="utf-8"))
     meta, models, profiles = data["meta"], data["models"], data["profiles"]
@@ -169,7 +204,7 @@ def build(cm: Path, today: dt.date):
         row["rating_en"] = RATING_EN.get(row["rating"], row["rating"]) if row["rating"] else None
         # mirror the model page for every non-Taiwan company
         if not tw and m:
-            src = model_src(cm, m)
+            src = reading_pages(cm).get(m["folder"]) or model_src(cm, m)
             if src:
                 mirrors[m["folder"]] = src
                 row["model_url"] = f"/models/{m['folder']}.html"
@@ -258,8 +293,9 @@ def build(cm: Path, today: dt.date):
     for old in mdir.glob("*.html"):
         old.unlink()
     for folder, src in mirrors.items():
-        shutil.copyfile(src, mdir / f"{folder}.html")
-    (mdir / "manifest.json").write_text(json.dumps({f: str(s.relative_to(cm)) for f, s in mirrors.items()},
+        (mdir / f"{folder}.html").write_text(mirror_body(src), encoding="utf-8")
+    (mdir / "manifest.json").write_text(json.dumps({f: (f"gh-pages:stocks/{f}.html" if isinstance(s, str)
+                                                        else str(s.relative_to(cm))) for f, s in mirrors.items()},
                                                    ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"coverage {len(rows)} (Taiwan {len(tw_rows)}), pages {len(pages)}, models mirrored {len(mirrors)}, "
           f"posts {list(posts)}, changes: " + ", ".join(f"{k} {len(v)}" for k, v in changes.items()))
