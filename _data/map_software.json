@@ -1,9 +1,9 @@
 {
- "version": "v0.2",
- "built": "2026-11-23",
- "prices": "2026-12-03、2026-12-04",
+ "version": "v0.2.1",
+ "built": "2026-12-17",
+ "prices": "2026-12-11",
  "n": 170,
- "n_model": 37,
+ "n_model": 38,
  "layers": [
   {
    "zh": {
@@ -1096,8 +1096,8 @@
        "tk": "0700-GAM",
        "name": "騰訊",
        "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/0700-gam/",
+       "new": "2026-12-15"
       },
       {
        "tk": "MSFT-GAM",

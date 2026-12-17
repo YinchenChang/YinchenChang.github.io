@@ -8,7 +8,8 @@ The compute map (markets/invest_map) stays with tools/build_coverage.py; run tha
 Writes:
   _data/map_software.json, _data/map_physical.json   map layers for the map page (public, sanitized)
   software/<slug>/index.html, physical/<slug>/index.html   company pages (Chinese profile)
-  models/software/<folder>.html, models/physical/<folder>.html   mirrored model pages (non-Taiwan only)
+  models/software/<folder>.html, models/physical/<folder>.html   mirrored model pages (non-Taiwan only); the
+      published 個股閱讀頁 when there is one (build_coverage.reading_pages), else the model HTML
 
 Taiwan rule (Andy 2026-10-31, applied to all three maps on 2026-12-11):
   Taiwan-listed stocks show no target price and nothing that reveals it: no upside (upside x price gives the
@@ -158,7 +159,8 @@ def software(cm, comp, out, mirrors, rows):
                         val = lambda k: (m.get(k) or {}).get("value")
                         r.update(rating=m.get("tier"), price=val("price"), target=val("tp"), upside=val("upside"))
                         src = cm / "software_ai" / m["folder"] / "dist" / m["xlsx"].replace(".xlsx", ".html")
-                        if src.exists():
+                        src = bc.reading_pages(cm).get(m["folder"]) or (src if src.exists() else None)
+                        if src:
                             mirrors[f'software/{m["folder"]}.html'] = src
                             r["model_url"] = f'/models/software/{m["folder"]}.html'
                     if p["tk"] in profiles:
@@ -204,7 +206,8 @@ def physical(cm, comp, out, mirrors, rows):
                     if v and not tw:
                         r.update(rating=v.get("tier"), price=v.get("close"), target=v.get("tp"), upside=v.get("up"))
                         src = cm / "physical_ai" / m["folder"] / "dist" / m["file"] if m else None
-                        if src and src.exists():
+                        src = (bc.reading_pages(cm).get(m["folder"]) if m else None) or (src if src and src.exists() else None)
+                        if src:
                             mirrors[f'physical/{m["folder"]}.html'] = src
                             r["model_url"] = f'/models/physical/{m["folder"]}.html'
                     if p["tk"] in profiles:
@@ -290,7 +293,7 @@ def build(cm: Path):
     for rel, src in mirrors.items():
         f = SITE / "models" / rel
         f.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(src, f)
+        f.write_text(bc.mirror_body(src), encoding="utf-8")
     n_tw = sum(r["tw"] for r in rows)
     print(f"software {maps['software']['version']}, physical {maps['physical']['version']}: {len(rows)} map rows "
           f"(Taiwan {n_tw}), pages {sum(1 for k in out if not k.startswith('_data'))}, models mirrored {len(mirrors)}")
