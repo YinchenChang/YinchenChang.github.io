@@ -87,7 +87,7 @@
     - s: live
       en: "Substrates, laminates and PCBs"
       zh: "載板、銅箔基板與 PCB"
-      tks: ["4062", "3037", "8046", "3189", "2802", "2383", "6274", "2368", "300476"]
+      tks: ["4062", "3037", "8046", "3189", "2802", "2383", "6274", "2368", "300476", "002463"]
 - en: {n: "Equipment", q: "How much tooling does the build-out require?"}
   zh: {n: "設備", q: "這波建置需要多少設備？"}
   segs:

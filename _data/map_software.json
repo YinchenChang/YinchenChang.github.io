@@ -1,9 +1,9 @@
 {
  "version": "v0.2.1",
  "built": "2026-12-17",
- "prices": "2026-12-11",
+ "prices": "2026-12-17、2026-12-18",
  "n": 170,
- "n_model": 38,
+ "n_model": 42,
  "layers": [
   {
    "zh": {
@@ -88,7 +88,7 @@
        "name": "Palo Alto Networks",
        "tw": false,
        "url": "/software/panw/",
-       "new": "2026-12-03"
+       "new": "2026-12-19"
       },
       {
        "tk": "NET",
@@ -429,7 +429,7 @@
        "name": "Adobe",
        "tw": false,
        "url": "/software/adbe/",
-       "new": "2026-12-03"
+       "new": "2026-12-18"
       },
       {
        "tk": "ADSK",
@@ -609,7 +609,7 @@
        "name": "Accenture",
        "tw": false,
        "url": "/software/acn/",
-       "new": "2026-12-03"
+       "new": "2026-12-19"
       },
       {
        "tk": "6702",
@@ -629,8 +629,8 @@
        "tk": "TCS",
        "name": "Tata Consultancy Services",
        "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/tcs/",
+       "new": "2026-12-19"
       },
       {
        "tk": "INFY",
@@ -700,7 +700,7 @@
        "name": "Samsung SDS",
        "tw": false,
        "url": "/software/018260/",
-       "new": "2026-12-03"
+       "new": "2026-12-19"
       },
       {
        "tk": "LTIM",
@@ -769,8 +769,8 @@
        "tk": "TEP",
        "name": "Teleperformance",
        "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/tep/",
+       "new": "2026-12-19"
       },
       {
        "tk": "CNXC",
@@ -928,8 +928,8 @@
        "tk": "OMC",
        "name": "Omnicom",
        "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/omc/",
+       "new": "2026-12-19"
       },
       {
        "tk": "PUB",
@@ -1005,8 +1005,8 @@
        "tk": "3690",
        "name": "美團",
        "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/3690/",
+       "new": "2026-12-19"
       },
       {
        "tk": "CPNG",
