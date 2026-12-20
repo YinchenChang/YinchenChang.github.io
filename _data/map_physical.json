@@ -1,7 +1,7 @@
 {
- "version": "v0.8.4",
- "built": "2026-12-17",
- "prices": "2026-12-16",
+ "version": "v0.8.9",
+ "built": "2026-12-19",
+ "prices": "2026-12-18",
  "n": 100,
  "n_model": 86,
  "layers": [
@@ -408,7 +408,7 @@
        "name": "Symbotic",
        "tw": false,
        "url": "/physical/sym/",
-       "new": "2026-11-23"
+       "new": "2026-12-18"
       },
       {
        "tk": "AUTO",
@@ -592,7 +592,7 @@
        "name": "Nidec 日本電產",
        "tw": false,
        "url": "/physical/6594/",
-       "new": "2026-11-24"
+       "new": "2026-12-19"
       },
       {
        "tk": "300124-M",
@@ -913,7 +913,7 @@
        "name": "Panasonic",
        "tw": false,
        "url": "/physical/6752/",
-       "new": "2026-12-07"
+       "new": "2026-12-19"
       },
       {
        "tk": "006400",
