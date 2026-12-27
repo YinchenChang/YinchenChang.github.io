@@ -30,7 +30,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_coverage as bc  # noqa: E402  (shared Taiwan filters and page helpers)
 
 SITE = bc.SITE
-KNOWN_MARKETS = ("台", "美", "日", "陸", "港", "韓", "歐", "未上市", "印", "加", "澳")
+KNOWN_MARKETS = ("台", "美", "日", "陸", "港", "韓", "歐", "未上市", "印", "加", "澳",
+                 "SpaceX 旗下")  # Anysphere (US, San Francisco), acquired by SpaceX 2026-08; not Taiwan
 # keys a Taiwan item may carry in the public map data; everything else is dropped before the guard
 TW_ITEM_KEYS = {"tk", "name", "tw", "url", "new"}
 VAL_KEYS = {"rating", "price", "target", "upside", "bear", "model_url"}

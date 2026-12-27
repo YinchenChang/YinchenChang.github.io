@@ -39,7 +39,7 @@
     - s: live
       en: "Custom ASIC, design services and IP"
       zh: "客製 ASIC、設計服務與 IP"
-      tks: [AVGO, MRVL, ARM, "2454", "3661", "3443"]
+      tks: [AVGO, MRVL, ARM, QCOM, "2454", "3661", "3443"]
 - en: {n: "Memory", q: "HBM supply, demand and pricing"}
   zh: {n: "記憶體", q: "HBM 的供需與價格"}
   segs:
@@ -57,7 +57,7 @@
     - s: live
       en: "Switching and connectivity chips"
       zh: "交換器與連接晶片"
-      tks: [ANET, "2345", CRDO, ALAB]
+      tks: [ANET, "2345", CRDO, ALAB, APH]
     - s: live
       en: "Optical modules and components"
       zh: "光模組與元件"
@@ -68,7 +68,7 @@
     - s: live
       en: "Server and rack assembly"
       zh: "伺服器與整櫃組裝"
-      tks: ["2382", "2317", "3231", "6669", DELL, SMCI]
+      tks: ["2382", "2317", "3231", "6669", DELL, SMCI, CLS]
     - s: live
       en: "Power and cooling"
       zh: "電源與散熱"

@@ -1,9 +1,9 @@
 {
- "version": "v0.2.1",
- "built": "2026-12-17",
- "prices": "2026-12-17、2026-12-18",
- "n": 170,
- "n_model": 42,
+ "version": "v0.2.5",
+ "built": "2026-12-26",
+ "prices": "2026-12-23、2026-12-24、2026-12-25",
+ "n": 73,
+ "n_model": 55,
  "layers": [
   {
    "zh": {
@@ -31,7 +31,7 @@
        "tk": "ORCL",
        "name": "Oracle",
        "tw": false,
-       "url": "/stocks/orcl/",
+       "url": null,
        "new": null
       },
       {
@@ -39,35 +39,28 @@
        "name": "Datadog",
        "tw": false,
        "url": "/software/ddog/",
-       "new": "2026-12-03"
+       "new": "2026-12-24"
       },
       {
        "tk": "PLTR",
        "name": "Palantir",
        "tw": false,
        "url": "/software/pltr/",
-       "new": "2026-12-03"
+       "new": "2026-12-24"
       },
       {
        "tk": "SNOW",
        "name": "Snowflake",
        "tw": false,
        "url": "/software/snow/",
-       "new": "2026-12-03"
+       "new": "2026-12-24"
       },
       {
        "tk": "MDB",
        "name": "MongoDB",
        "tw": false,
        "url": "/software/mdb/",
-       "new": "2026-12-03"
-      },
-      {
-       "tk": "688031",
-       "name": "星環科技",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       }
      ]
     },
@@ -81,70 +74,42 @@
        "name": "CrowdStrike",
        "tw": false,
        "url": "/software/crwd/",
-       "new": "2026-12-03"
+       "new": "2026-12-24"
       },
       {
        "tk": "PANW",
        "name": "Palo Alto Networks",
        "tw": false,
        "url": "/software/panw/",
-       "new": "2026-12-19"
+       "new": "2026-12-24"
       },
       {
        "tk": "NET",
        "name": "Cloudflare",
        "tw": false,
        "url": "/software/net/",
-       "new": "2026-12-03"
+       "new": "2026-12-24"
       },
       {
        "tk": "FTNT",
        "name": "Fortinet",
        "tw": false,
        "url": "/software/ftnt/",
-       "new": "2026-12-03"
-      },
-      {
-       "tk": "OKTA",
-       "name": "Okta",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       },
       {
        "tk": "ZS",
        "name": "Zscaler",
        "tw": false,
        "url": "/software/zs/",
-       "new": "2026-12-03"
+       "new": "2026-12-24"
       },
       {
        "tk": "4704",
        "name": "Trend Micro 趨勢科技",
        "tw": false,
        "url": "/software/4704/",
-       "new": "2026-12-03"
-      },
-      {
-       "tk": "CHKP",
-       "name": "Check Point",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "688561",
-       "name": "奇安信",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "300454",
-       "name": "深信服",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       }
      ]
     },
@@ -158,25 +123,11 @@
        "name": "Atlassian",
        "tw": false,
        "url": "/software/team/",
-       "new": "2026-12-07"
+       "new": "2026-12-24"
       },
       {
        "tk": "MSFT-GH",
        "name": "Microsoft",
-       "tw": false,
-       "url": "/stocks/msft/",
-       "new": null
-      },
-      {
-       "tk": "GTLB",
-       "name": "GitLab",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "FROG",
-       "name": "JFrog",
        "tw": false,
        "url": null,
        "new": null
@@ -205,42 +156,14 @@
        "name": "Salesforce",
        "tw": false,
        "url": "/software/crm/",
-       "new": "2026-12-03"
+       "new": "2026-12-24"
       },
       {
        "tk": "HUBS",
        "name": "HubSpot",
        "tw": false,
        "url": "/software/hubs/",
-       "new": "2026-12-03"
-      },
-      {
-       "tk": "NICE",
-       "name": "NICE",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "FRSH",
-       "name": "Freshworks",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "4443",
-       "name": "Sansan",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "ZENDESK",
-       "name": "Zendesk",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       }
      ]
     },
@@ -254,67 +177,18 @@
        "name": "Intuit",
        "tw": false,
        "url": "/software/intu/",
-       "new": "2026-12-07"
+       "new": "2026-12-24"
       },
       {
        "tk": "SAP",
        "name": "SAP",
        "tw": false,
        "url": "/software/sap/",
-       "new": "2026-12-03"
+       "new": "2026-12-24"
       },
       {
        "tk": "ORCL-ERP",
        "name": "Oracle",
-       "tw": false,
-       "url": "/stocks/orcl/",
-       "new": null
-      },
-      {
-       "tk": "4684",
-       "name": "OBIC",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "XRO",
-       "name": "Xero",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "600588",
-       "name": "用友網絡",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "0268.HK",
-       "name": "金蝶國際",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "3994",
-       "name": "Money Forward",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "4478",
-       "name": "freee",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "300378",
-       "name": "鼎捷數智",
        "tw": false,
        "url": null,
        "new": null
@@ -330,50 +204,22 @@
        "tk": "ADP",
        "name": "ADP",
        "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/adp/",
+       "new": "2026-12-24"
       },
       {
        "tk": "6098",
        "name": "Recruit 瑞可利",
        "tw": false,
        "url": "/software/6098/",
-       "new": "2026-12-03"
+       "new": "2026-12-24"
       },
       {
        "tk": "WDAY",
        "name": "Workday",
        "tw": false,
        "url": "/software/wday/",
-       "new": "2026-12-07"
-      },
-      {
-       "tk": "PAYX",
-       "name": "Paychex",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "BZ",
-       "name": "看準科技",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "3130",
-       "name": "104 人力銀行",
-       "tw": true,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "SEK",
-       "name": "SEEK",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       }
      ]
     },
@@ -387,35 +233,7 @@
        "name": "ServiceNow",
        "tw": false,
        "url": "/software/now/",
-       "new": "2026-12-03"
-      },
-      {
-       "tk": "PATH",
-       "name": "UiPath",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "MNDY",
-       "name": "monday.com",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "APPN",
-       "name": "Appian",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "ASAN",
-       "name": "Asana",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       }
      ]
     },
@@ -429,74 +247,25 @@
        "name": "Adobe",
        "tw": false,
        "url": "/software/adbe/",
-       "new": "2026-12-18"
+       "new": "2026-12-24"
       },
       {
        "tk": "ADSK",
        "name": "Autodesk",
        "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/adsk/",
+       "new": "2026-12-24"
       },
       {
        "tk": "MSFT-365",
        "name": "Microsoft",
        "tw": false,
-       "url": "/stocks/msft/",
+       "url": null,
        "new": null
       },
       {
        "tk": "CANVA",
        "name": "Canva",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "DOCU",
-       "name": "DocuSign",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "FIG",
-       "name": "Figma",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "688111",
-       "name": "金山辦公",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "BOX",
-       "name": "Box",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "4776",
-       "name": "Cybozu",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "DBX",
-       "name": "Dropbox",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "300624",
-       "name": "萬興科技",
        "tw": false,
        "url": null,
        "new": null
@@ -513,77 +282,28 @@
        "name": "RELX",
        "tw": false,
        "url": "/software/relx/",
-       "new": "2026-12-07"
+       "new": "2026-12-24"
       },
       {
        "tk": "SPGI",
        "name": "S&P Global",
        "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/spgi/",
+       "new": "2026-12-24"
       },
       {
        "tk": "TRI",
        "name": "Thomson Reuters",
        "tw": false,
        "url": "/software/tri/",
-       "new": "2026-12-03"
+       "new": "2026-12-24"
       },
       {
        "tk": "VEEV",
        "name": "Veeva",
        "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "CSU",
-       "name": "Constellation Software",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "GWRE",
-       "name": "Guidewire",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "LSEG",
-       "name": "London Stock Exchange Group",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "2413",
-       "name": "M3",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "TYL",
-       "name": "Tyler Technologies",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "WKL",
-       "name": "Wolters Kluwer",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "600570",
-       "name": "恒生電子",
-       "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/veev/",
+       "new": "2026-12-24"
       }
      ]
     }
@@ -609,154 +329,49 @@
        "name": "Accenture",
        "tw": false,
        "url": "/software/acn/",
-       "new": "2026-12-19"
+       "new": "2026-12-24"
       },
       {
        "tk": "6702",
        "name": "Fujitsu 富士通",
        "tw": false,
        "url": "/software/6702/",
-       "new": "2026-12-03"
-      },
-      {
-       "tk": "NTTDATA",
-       "name": "NTT Data",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       },
       {
        "tk": "TCS",
        "name": "Tata Consultancy Services",
        "tw": false,
        "url": "/software/tcs/",
-       "new": "2026-12-19"
-      },
-      {
-       "tk": "INFY",
-       "name": "Infosys",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       },
       {
        "tk": "6701",
        "name": "NEC",
        "tw": false,
        "url": "/software/6701/",
-       "new": "2026-12-03"
+       "new": "2026-12-24"
       },
       {
        "tk": "4307",
        "name": "野村總研 NRI",
        "tw": false,
        "url": "/software/4307/",
-       "new": "2026-12-03"
-      },
-      {
-       "tk": "064400",
-       "name": "LG CNS",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "301236",
-       "name": "軟通動力",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "CAP",
-       "name": "Capgemini",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       },
       {
        "tk": "CTSH",
        "name": "Cognizant",
        "tw": false,
        "url": "/software/ctsh/",
-       "new": "2026-12-03"
-      },
-      {
-       "tk": "HCLTECH",
-       "name": "HCLTech",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "IBM",
-       "name": "IBM",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       },
       {
        "tk": "018260",
        "name": "Samsung SDS",
        "tw": false,
        "url": "/software/018260/",
-       "new": "2026-12-19"
-      },
-      {
-       "tk": "LTIM",
-       "name": "LTIMindtree",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "SCSK",
-       "name": "SCSK",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "3626",
-       "name": "TIS",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "TECHM",
-       "name": "Tech Mahindra",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "WIPRO",
-       "name": "Wipro",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "0354.HK",
-       "name": "中軟國際",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "6214",
-       "name": "精誠資訊",
-       "tw": true,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "EPAM",
-       "name": "EPAM",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       }
      ]
     },
@@ -770,35 +385,7 @@
        "name": "Teleperformance",
        "tw": false,
        "url": "/software/tep/",
-       "new": "2026-12-19"
-      },
-      {
-       "tk": "CNXC",
-       "name": "Concentrix",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "G",
-       "name": "Genpact",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "FSL",
-       "name": "Firstsource",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "9715",
-       "name": "Transcosmos",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       }
      ]
     }
@@ -823,14 +410,14 @@
        "tk": "GOOGL",
        "name": "Alphabet",
        "tw": false,
-       "url": "/stocks/googl/",
+       "url": null,
        "new": null
       },
       {
        "tk": "META",
        "name": "Meta",
        "tw": false,
-       "url": "/stocks/meta/",
+       "url": null,
        "new": null
       },
       {
@@ -852,21 +439,21 @@
        "name": "AppLovin",
        "tw": false,
        "url": "/software/app/",
-       "new": "2026-12-03"
+       "new": "2026-12-24"
       },
       {
        "tk": "4689",
        "name": "LY Corp",
        "tw": false,
        "url": "/software/4689/",
-       "new": "2026-12-03"
+       "new": "2026-12-24"
       },
       {
        "tk": "035420",
        "name": "Naver",
        "tw": false,
        "url": "/software/035420/",
-       "new": "2026-12-03"
+       "new": "2026-12-24"
       },
       {
        "tk": "9888",
@@ -880,42 +467,21 @@
        "name": "CyberAgent",
        "tw": false,
        "url": "/software/4751/",
-       "new": "2026-12-03"
+       "new": "2026-12-24"
       },
       {
        "tk": "035720",
        "name": "Kakao",
        "tw": false,
        "url": "/software/035720/",
-       "new": "2026-12-03"
-      },
-      {
-       "tk": "TTD",
-       "name": "The Trade Desk",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       },
       {
        "tk": "1024.HK",
        "name": "快手",
        "tw": false,
        "url": "/software/1024-hk/",
-       "new": "2026-12-03"
-      },
-      {
-       "tk": "PINS",
-       "name": "Pinterest",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "RDDT",
-       "name": "Reddit",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       }
      ]
     },
@@ -929,35 +495,21 @@
        "name": "Omnicom",
        "tw": false,
        "url": "/software/omc/",
-       "new": "2026-12-19"
+       "new": "2026-12-24"
       },
       {
        "tk": "PUB",
        "name": "Publicis",
        "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "WPP",
-       "name": "WPP",
-       "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/pub/",
+       "new": "2026-12-24"
       },
       {
        "tk": "4324",
        "name": "電通 Dentsu",
        "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "2433",
-       "name": "博報堂 DY",
-       "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/4324/",
+       "new": "2026-12-24"
       }
      ]
     },
@@ -970,106 +522,43 @@
        "tk": "AMZN-EC",
        "name": "Amazon",
        "tw": false,
-       "url": "/stocks/amzn/",
+       "url": null,
        "new": null
       },
       {
        "tk": "BABA-EC",
        "name": "阿里巴巴",
        "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/baba-ec/",
+       "new": "2026-12-24"
       },
       {
        "tk": "BKNG",
        "name": "Booking Holdings",
        "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/bkng/",
+       "new": "2026-12-24"
       },
       {
        "tk": "SHOP",
        "name": "Shopify",
        "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/shop/",
+       "new": "2026-12-24"
       },
       {
        "tk": "PDD",
        "name": "拼多多",
        "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/pdd/",
+       "new": "2026-12-24"
       },
       {
        "tk": "3690",
        "name": "美團",
        "tw": false,
        "url": "/software/3690/",
-       "new": "2026-12-19"
-      },
-      {
-       "tk": "CPNG",
-       "name": "Coupang",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "MELI",
-       "name": "MercadoLibre",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "SE",
-       "name": "Sea",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "9618",
-       "name": "京東",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "9961",
-       "name": "攜程 Trip.com",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "4755",
-       "name": "樂天集團",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "4385",
-       "name": "Mercari",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "8454",
-       "name": "富邦媒",
-       "tw": true,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "GRAB",
-       "name": "Grab",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       }
      ]
     },
@@ -1090,39 +579,18 @@
        "name": "任天堂",
        "tw": false,
        "url": "/software/7974/",
-       "new": "2026-12-07"
+       "new": "2026-12-24"
       },
       {
        "tk": "0700-GAM",
        "name": "騰訊",
        "tw": false,
        "url": "/software/0700-gam/",
-       "new": "2026-12-15"
+       "new": "2026-12-24"
       },
       {
        "tk": "MSFT-GAM",
        "name": "Microsoft",
-       "tw": false,
-       "url": "/stocks/msft/",
-       "new": null
-      },
-      {
-       "tk": "RBLX",
-       "name": "Roblox",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "MIHOYO",
-       "name": "米哈遊",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "9999",
-       "name": "網易",
        "tw": false,
        "url": null,
        "new": null
@@ -1132,91 +600,21 @@
        "name": "Capcom",
        "tw": false,
        "url": "/software/9697/",
-       "new": "2026-12-03"
-      },
-      {
-       "tk": "259960",
-       "name": "Krafton",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       },
       {
        "tk": "3659",
        "name": "Nexon",
        "tw": false,
        "url": "/software/3659/",
-       "new": "2026-12-07"
-      },
-      {
-       "tk": "TTWO",
-       "name": "Take-Two",
-       "tw": false,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       },
       {
        "tk": "7832",
        "name": "萬代南夢宮",
        "tw": false,
        "url": "/software/7832/",
-       "new": "2026-12-07"
-      },
-      {
-       "tk": "CDR",
-       "name": "CD Projekt",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "EA",
-       "name": "Electronic Arts",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "9766",
-       "name": "Konami",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "U",
-       "name": "Unity",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "036570",
-       "name": "NCSoft",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "251270",
-       "name": "Netmarble",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "9684",
-       "name": "Square Enix",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "3293",
-       "name": "鈊象",
-       "tw": true,
-       "url": null,
-       "new": null
+       "new": "2026-12-24"
       }
      ]
     },
@@ -1229,57 +627,15 @@
        "tk": "NFLX",
        "name": "Netflix",
        "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/nflx/",
+       "new": "2026-12-24"
       },
       {
        "tk": "SPOT",
        "name": "Spotify",
        "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "1698",
-       "name": "騰訊音樂",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "WBTN",
-       "name": "Webtoon Entertainment",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "352820",
-       "name": "HYBE",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "9468",
-       "name": "KADOKAWA",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "9626",
-       "name": "嗶哩嗶哩",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "9602",
-       "name": "東寶 Toho",
-       "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/spot/",
+       "new": "2026-12-24"
       }
      ]
     }
@@ -1303,13 +659,6 @@
       {
        "tk": "ANYSPHERE",
        "name": "Anysphere",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "DUOL",
-       "name": "Duolingo",
        "tw": false,
        "url": null,
        "new": null
@@ -1339,36 +688,8 @@
        "tk": "1357",
        "name": "美圖",
        "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "4180",
-       "name": "Appier 沛星",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "3993",
-       "name": "PKSHA Technology",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "6682",
-       "name": "第四範式",
-       "tw": false,
-       "url": null,
-       "new": null
-      },
-      {
-       "tk": "AI",
-       "name": "C3.ai",
-       "tw": false,
-       "url": null,
-       "new": null
+       "url": "/software/1357/",
+       "new": "2026-12-24"
       }
      ]
     }

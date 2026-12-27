@@ -1,9 +1,9 @@
 {
- "version": "v0.8.9",
- "built": "2026-12-19",
- "prices": "2026-12-18",
- "n": 100,
- "n_model": 86,
+ "version": "v0.8.29",
+ "built": "2026-12-26",
+ "prices": "2026-12-25",
+ "n": 98,
+ "n_model": 87,
  "layers": [
   {
    "zh": {
@@ -31,7 +31,7 @@
        "name": "百度（Apollo Go）",
        "tw": false,
        "url": "/physical/bidu/",
-       "new": "2026-12-07"
+       "new": "2026-12-26"
       },
       {
        "tk": "TSLA-RT",
@@ -41,32 +41,32 @@
        "new": null
       },
       {
-       "tk": "AMZN",
-       "name": "Amazon（Zoox；Amazon Robotics）",
-       "tw": false,
-       "url": "/stocks/amzn/",
-       "new": null
-      },
-      {
        "tk": "PONY",
        "name": "小馬智行 Pony.ai",
        "tw": false,
        "url": "/physical/pony/",
-       "new": "2026-11-23"
+       "new": "2026-12-26"
       },
       {
        "tk": "WRD",
        "name": "文遠知行 WeRide",
        "tw": false,
        "url": "/physical/wrd/",
-       "new": "2026-11-24"
+       "new": "2026-12-26"
       },
       {
        "tk": "UBER",
        "name": "Uber",
        "tw": false,
        "url": "/physical/uber/",
-       "new": "2026-12-07"
+       "new": "2026-12-25"
+      },
+      {
+       "tk": "AMZN",
+       "name": "Amazon（Zoox；Amazon Robotics）",
+       "tw": false,
+       "url": "/stocks/amzn/",
+       "new": null
       }
      ]
     }
@@ -91,14 +91,14 @@
        "name": "Mobileye",
        "tw": false,
        "url": "/physical/mbly/",
-       "new": "2026-11-23"
+       "new": "2026-12-24"
       },
       {
        "tk": "9660",
        "name": "地平線 Horizon Robotics",
        "tw": false,
        "url": "/physical/9660/",
-       "new": "2026-11-23"
+       "new": "2026-12-26"
       },
       {
        "tk": "HUAWEI",
@@ -112,7 +112,7 @@
        "name": "Denso 電裝",
        "tw": false,
        "url": "/physical/6902/",
-       "new": "2026-12-07"
+       "new": "2026-12-26"
       }
      ]
     },
@@ -125,35 +125,35 @@
        "name": "Tesla（車與 FSD）",
        "tw": false,
        "url": "/models/physical/tesla.html",
-       "new": "2026-12-02"
+       "new": "2026-12-24"
       },
       {
        "tk": "1211",
        "name": "比亞迪",
        "tw": false,
        "url": "/physical/1211/",
-       "new": "2026-12-07"
+       "new": "2026-12-24"
       },
       {
        "tk": "9868",
        "name": "小鵬汽車（含人形 IRON）",
        "tw": false,
        "url": "/physical/9868/",
-       "new": "2026-11-29"
+       "new": "2026-12-25"
       },
       {
        "tk": "1810-EV",
        "name": "小米集團（汽車）",
        "tw": false,
        "url": "/models/physical/xiaomi.html",
-       "new": "2026-12-07"
+       "new": "2026-12-25"
       },
       {
        "tk": "2015",
        "name": "理想汽車",
        "tw": false,
        "url": "/physical/2015/",
-       "new": "2026-11-29"
+       "new": "2026-12-25"
       }
      ]
     },
@@ -173,21 +173,21 @@
        "name": "耐世特 Nexteer",
        "tw": false,
        "url": "/physical/1316/",
-       "new": "2026-11-23"
+       "new": "2026-12-26"
       },
       {
        "tk": "012330",
        "name": "Hyundai Mobis",
        "tw": false,
        "url": "/physical/012330/",
-       "new": "2026-11-29"
+       "new": "2026-12-24"
       },
       {
        "tk": "603596",
        "name": "伯特利",
        "tw": false,
        "url": "/physical/603596/",
-       "new": "2026-11-29"
+       "new": "2026-12-26"
       }
      ]
     }
@@ -196,7 +196,7 @@
   {
    "zh": {
     "n": "工業機器人（含協作）",
-    "q": "AI 能否把機器人從固定工位推向彈性產線？"
+    "q": "回本期是否已低於客戶門檻？協作型占比會不會上升？"
    },
    "en": {
     "n": "Industrial robots (incl. cobots)",
@@ -212,28 +212,28 @@
        "name": "Fanuc 發那科",
        "tw": false,
        "url": "/physical/6954/",
-       "new": "2026-11-23"
+       "new": "2026-12-25"
       },
       {
        "tk": "6506",
        "name": "Yaskawa 安川電機",
        "tw": false,
        "url": "/physical/6506/",
-       "new": "2026-11-23"
+       "new": "2026-12-25"
       },
       {
        "tk": "000333",
        "name": "美的集團（KUKA）",
        "tw": false,
        "url": "/physical/000333/",
-       "new": "2026-12-07"
+       "new": "2026-12-25"
       },
       {
        "tk": "300124",
        "name": "匯川技術 Inovance",
        "tw": false,
        "url": "/physical/300124/",
-       "new": "2026-11-24"
+       "new": "2026-12-25"
       },
       {
        "tk": "TER",
@@ -247,35 +247,35 @@
        "name": "埃斯頓 Estun",
        "tw": false,
        "url": "/physical/002747/",
-       "new": "2026-11-24"
+       "new": "2026-12-24"
       },
       {
        "tk": "7012",
        "name": "川崎重工",
        "tw": false,
        "url": "/physical/7012/",
-       "new": "2026-11-29"
+       "new": "2026-12-25"
       },
       {
        "tk": "6474",
        "name": "不二越 Nachi",
        "tw": false,
        "url": "/physical/6474/",
-       "new": "2026-11-29"
+       "new": "2026-12-24"
       },
       {
        "tk": "4585",
        "name": "達明機器人",
        "tw": true,
        "url": "/physical/4585/",
-       "new": "2026-11-29"
+       "new": "2026-12-25"
       },
       {
        "tk": "454910",
        "name": "Doosan Robotics",
        "tw": false,
        "url": "/physical/454910/",
-       "new": "2026-11-29"
+       "new": "2026-12-24"
       },
       {
        "tk": "2432",
@@ -303,6 +303,13 @@
      "en": "Humanoid robot makers",
      "items": [
       {
+       "tk": "AGIBOT",
+       "name": "智元 AgiBot（控股上緯新材 688585）",
+       "tw": false,
+       "url": "/physical/agibot/",
+       "new": null
+      },
+      {
        "tk": "UNITREE",
        "name": "宇樹 Unitree",
        "tw": false,
@@ -314,21 +321,14 @@
        "name": "Tesla（Optimus；FSD／Robotaxi）",
        "tw": false,
        "url": "/physical/tsla/",
-       "new": "2026-12-02"
-      },
-      {
-       "tk": "AGIBOT",
-       "name": "智元 AgiBot（控股上緯新材 688585）",
-       "tw": false,
-       "url": "/physical/agibot/",
-       "new": null
+       "new": "2026-12-24"
       },
       {
        "tk": "9880",
        "name": "優必選 UBTech",
        "tw": false,
        "url": "/physical/9880/",
-       "new": "2026-11-23"
+       "new": "2026-12-24"
       },
       {
        "tk": "FIGURE",
@@ -342,21 +342,21 @@
        "name": "現代汽車（Boston Dynamics）",
        "tw": false,
        "url": "/physical/005380/",
-       "new": "2026-12-07"
+       "new": "2026-12-25"
       },
       {
        "tk": "1810",
        "name": "小米集團",
        "tw": false,
        "url": "/physical/1810/",
-       "new": "2026-12-07"
+       "new": "2026-12-25"
       },
       {
        "tk": "277810",
        "name": "Rainbow Robotics",
        "tw": false,
        "url": "/physical/277810/",
-       "new": "2026-11-29"
+       "new": "2026-12-24"
       }
      ]
     },
@@ -376,7 +376,7 @@
        "name": "立訊精密",
        "tw": false,
        "url": "/physical/002475/",
-       "new": "2026-12-07"
+       "new": "2026-12-26"
       }
      ]
     }
@@ -401,49 +401,49 @@
        "name": "Daifuku 大福",
        "tw": false,
        "url": "/physical/6383/",
-       "new": "2026-11-24"
+       "new": "2026-12-25"
       },
       {
        "tk": "SYM",
        "name": "Symbotic",
        "tw": false,
        "url": "/physical/sym/",
-       "new": "2026-12-18"
+       "new": "2026-12-24"
       },
       {
        "tk": "AUTO",
        "name": "AutoStore",
        "tw": false,
        "url": "/physical/auto/",
-       "new": "2026-11-24"
+       "new": "2026-12-24"
       },
       {
        "tk": "2590",
        "name": "極智嘉 Geek+",
        "tw": false,
        "url": "/physical/2590/",
-       "new": "2026-11-23"
+       "new": "2026-12-24"
       },
       {
        "tk": "KGX",
        "name": "KION（Dematic）",
        "tw": false,
        "url": "/physical/kgx/",
-       "new": "2026-11-24"
+       "new": "2026-12-24"
       },
       {
        "tk": "OCDO",
        "name": "Ocado",
        "tw": false,
        "url": "/physical/ocdo/",
-       "new": "2026-11-29"
+       "new": "2026-12-24"
       },
       {
        "tk": "2464",
        "name": "盟立",
        "tw": true,
        "url": "/physical/2464/",
-       "new": "2026-11-29"
+       "new": "2026-12-24"
       }
      ]
     }
@@ -468,42 +468,42 @@
        "name": "Harmonic Drive Systems 哈默納科",
        "tw": false,
        "url": "/physical/6324/",
-       "new": "2026-11-23"
+       "new": "2026-12-24"
       },
       {
        "tk": "6268",
        "name": "Nabtesco 納博特斯克",
        "tw": false,
        "url": "/physical/6268/",
-       "new": "2026-11-23"
+       "new": "2026-12-25"
       },
       {
        "tk": "688017",
        "name": "綠的諧波 Leaderdrive",
        "tw": false,
        "url": "/physical/688017/",
-       "new": "2026-11-23"
+       "new": "2026-12-24"
       },
       {
        "tk": "002472",
        "name": "雙環傳動",
        "tw": false,
        "url": "/physical/002472/",
-       "new": "2026-11-24"
+       "new": "2026-12-25"
       },
       {
        "tk": "002896",
        "name": "中大力德",
        "tw": false,
        "url": "/physical/002896/",
-       "new": "2026-11-29"
+       "new": "2026-12-24"
       },
       {
        "tk": "1536",
        "name": "和大",
        "tw": true,
        "url": "/physical/1536/",
-       "new": "2026-11-29"
+       "new": "2026-12-25"
       }
      ]
     },
@@ -516,49 +516,49 @@
        "name": "THK",
        "tw": false,
        "url": "/physical/6481/",
-       "new": "2026-11-23"
+       "new": "2026-12-24"
       },
       {
        "tk": "2049",
        "name": "上銀 HIWIN",
        "tw": true,
        "url": "/physical/2049/",
-       "new": "2026-11-23"
+       "new": "2026-12-25"
       },
       {
        "tk": "6471",
        "name": "NSK 日本精工",
        "tw": false,
        "url": "/physical/6471/",
-       "new": "2026-11-24"
+       "new": "2026-12-24"
       },
       {
        "tk": "SHA0",
        "name": "Schaeffler 舍弗勒",
        "tw": false,
        "url": "/physical/sha0/",
-       "new": "2026-11-24"
+       "new": "2026-12-24"
       },
       {
        "tk": "601100",
        "name": "恒立液壓",
        "tw": false,
        "url": "/physical/601100/",
-       "new": "2026-11-24"
+       "new": "2026-12-25"
       },
       {
        "tk": "603667",
        "name": "五洲新春",
        "tw": false,
        "url": "/physical/603667/",
-       "new": "2026-11-24"
+       "new": "2026-12-24"
       },
       {
        "tk": "603009",
        "name": "北特科技",
        "tw": false,
        "url": "/physical/603009/",
-       "new": "2026-11-29"
+       "new": "2026-12-24"
       },
       {
        "tk": "300580",
@@ -572,7 +572,7 @@
        "name": "直得",
        "tw": true,
        "url": "/physical/1597/",
-       "new": "2026-11-29"
+       "new": "2026-12-24"
       }
      ]
     },
@@ -592,21 +592,21 @@
        "name": "Nidec 日本電產",
        "tw": false,
        "url": "/physical/6594/",
-       "new": "2026-12-19"
+       "new": "2026-12-25"
       },
       {
        "tk": "300124-M",
        "name": "匯川技術（伺服驅動）",
        "tw": false,
        "url": "/models/physical/inovance.html",
-       "new": "2026-11-24"
+       "new": "2026-12-25"
       },
       {
        "tk": "RRX",
        "name": "Regal Rexnord（Kollmorgen 無框馬達）",
        "tw": false,
        "url": "/physical/rrx/",
-       "new": "2026-11-24"
+       "new": "2026-12-25"
       },
       {
        "tk": "2308",
@@ -620,7 +620,7 @@
        "name": "鳴志電器",
        "tw": false,
        "url": "/physical/603728/",
-       "new": "2026-11-24"
+       "new": "2026-12-24"
       },
       {
        "tk": "4576",
@@ -647,14 +647,14 @@
        "name": "三花智控",
        "tw": false,
        "url": "/physical/002050/",
-       "new": "2026-11-24"
+       "new": "2026-12-25"
       },
       {
        "tk": "601689",
        "name": "拓普集團",
        "tw": false,
        "url": "/physical/601689/",
-       "new": "2026-11-24"
+       "new": "2026-12-25"
       }
      ]
     }
@@ -679,42 +679,42 @@
        "name": "Sony 索尼（CIS）",
        "tw": false,
        "url": "/physical/6758/",
-       "new": "2026-12-07"
+       "new": "2026-12-25"
       },
       {
        "tk": "603501",
        "name": "豪威 OmniVision（韋爾）",
        "tw": false,
        "url": "/physical/603501/",
-       "new": "2026-11-24"
+       "new": "2026-12-25"
       },
       {
        "tk": "2382.HK",
        "name": "舜宇光學",
        "tw": false,
        "url": "/physical/2382-hk/",
-       "new": "2026-11-24"
+       "new": "2026-12-24"
       },
       {
        "tk": "011070",
        "name": "LG Innotek",
        "tw": false,
        "url": "/physical/011070/",
-       "new": "2026-11-29"
+       "new": "2026-12-25"
       },
       {
        "tk": "688322",
        "name": "奧比中光",
        "tw": false,
        "url": "/physical/688322/",
-       "new": "2026-11-24"
+       "new": "2026-12-24"
       },
       {
        "tk": "3008",
        "name": "大立光",
        "tw": true,
        "url": "/physical/3008/",
-       "new": "2026-11-29"
+       "new": "2026-12-25"
       },
       {
        "tk": "3406",
@@ -734,21 +734,21 @@
        "name": "禾賽 Hesai",
        "tw": false,
        "url": "/physical/hsai/",
-       "new": "2026-11-24"
+       "new": "2026-12-25"
       },
       {
        "tk": "2498",
        "name": "速騰聚創 RoboSense",
        "tw": false,
        "url": "/physical/2498/",
-       "new": "2026-11-24"
+       "new": "2026-12-25"
       },
       {
        "tk": "OUST",
        "name": "Ouster",
        "tw": false,
        "url": "/physical/oust/",
-       "new": "2026-11-29"
+       "new": "2026-12-24"
       }
      ]
     },
@@ -761,28 +761,21 @@
        "name": "Novanta（ATI 力感測）",
        "tw": false,
        "url": "/physical/novt/",
-       "new": "2026-11-24"
+       "new": "2026-12-24"
       },
       {
        "tk": "603662",
        "name": "柯力傳感",
        "tw": false,
        "url": "/physical/603662/",
-       "new": "2026-11-29"
-      },
-      {
-       "tk": "PAXINI",
-       "name": "帕西尼",
-       "tw": false,
-       "url": "/physical/paxini/",
-       "new": null
+       "new": "2026-12-25"
       },
       {
        "tk": "300007",
        "name": "漢威科技",
        "tw": false,
        "url": "/physical/300007/",
-       "new": "2026-11-29"
+       "new": "2026-12-24"
       }
      ]
     },
@@ -795,7 +788,7 @@
        "name": "Keyence 基恩斯",
        "tw": false,
        "url": "/physical/6861/",
-       "new": "2026-11-23"
+       "new": "2026-12-25"
       }
      ]
     }
@@ -827,7 +820,7 @@
        "name": "兆威機電",
        "tw": false,
        "url": "/physical/003021/",
-       "new": "2026-11-24"
+       "new": "2026-12-24"
       }
      ]
     },
@@ -840,7 +833,7 @@
        "name": "SMC",
        "tw": false,
        "url": "/physical/6273/",
-       "new": "2026-11-23"
+       "new": "2026-12-25"
       }
      ]
     }
@@ -857,7 +850,7 @@
    },
    "segs": [
     {
-     "zh": "運算晶片（權威：AI供應鏈，只讀）",
+     "zh": "運算晶片",
      "en": "Compute chips",
      "items": [
       {
@@ -878,14 +871,7 @@
        "tk": "QCOM",
        "name": "Qualcomm",
        "tw": false,
-       "url": "/physical/qcom/",
-       "new": null
-      },
-      {
-       "tk": "AMBA",
-       "name": "Ambarella",
-       "tw": false,
-       "url": "/physical/amba/",
+       "url": "/stocks/qcom/",
        "new": null
       }
      ]
@@ -899,28 +885,28 @@
        "name": "寧德時代 CATL",
        "tw": false,
        "url": "/physical/300750/",
-       "new": "2026-12-07"
+       "new": "2026-12-24"
       },
       {
        "tk": "373220",
        "name": "LG Energy Solution",
        "tw": false,
        "url": "/physical/373220/",
-       "new": "2026-11-29"
+       "new": "2026-12-24"
       },
       {
        "tk": "6752",
        "name": "Panasonic",
        "tw": false,
        "url": "/physical/6752/",
-       "new": "2026-12-19"
+       "new": "2026-12-25"
       },
       {
        "tk": "006400",
        "name": "Samsung SDI",
        "tw": false,
        "url": "/physical/006400/",
-       "new": "2026-11-29"
+       "new": "2026-12-25"
       }
      ]
     },
@@ -933,7 +919,7 @@
        "name": "貿聯-KY",
        "tw": true,
        "url": "/physical/3665/",
-       "new": "2026-11-29"
+       "new": "2026-12-24"
       }
      ]
     }
